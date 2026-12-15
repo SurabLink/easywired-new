@@ -872,3 +872,100 @@ html[data-theme="dark"] .content h2 .legacy-font,
 html[data-theme="dark"] .content h3 .legacy-font {
   color: var(--brand) !important;
 }
+
+/* ---------- Community-Fragen: Kopfzeile + Karten-Raster -----------------
+   Alle Vorschaubilder erscheinen im einheitlichen 16:9-Format (object-fit),
+   die Karten sind gleich hoch und das Raster bricht responsiv um. */
+.content.community-page {
+  --cf-gap: 24px;
+}
+.community-page .cf-head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 0 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.community-page .cf-head__logo {
+  width: 72px;
+  height: 72px;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 0;
+  flex: 0 0 auto;
+}
+.community-page .cf-head__title {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 28px);
+}
+.community-page .cf-intro {
+  max-width: 640px;
+  margin: 0 auto 32px;
+  text-align: center;
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: var(--text);
+}
+.community-page .cf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--cf-gap);
+}
+.community-page .cf-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  color: var(--text);
+  text-decoration: none;
+  transition: transform var(--t-fast), box-shadow var(--t-fast), border-color var(--t-fast);
+}
+.community-page .cf-card:hover,
+.community-page .cf-card:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--brand);
+}
+.community-page .cf-card__media {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+.community-page .cf-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  border-radius: 0;
+}
+.community-page .cf-card__title {
+  flex: 1 1 auto;
+  padding: 16px 18px 18px;
+  font-size: 1.05em;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--brand);
+}
+@media (min-width: 641px) {
+  .community-page .cf-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - var(--cf-gap) / 2);
+  }
+}
+@media (max-width: 640px) {
+  .community-page .cf-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .community-page .cf-head {
+    flex-direction: column;
+    text-align: center;
+  }
+}
