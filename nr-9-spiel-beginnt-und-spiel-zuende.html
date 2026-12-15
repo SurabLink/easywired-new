@@ -118,7 +118,7 @@
 					
 				</div>				<div class="ew-multicol-col iw-013">
 
-<h2 class="ew-content-title"><br />&#8203;Wired Handbuch f&uuml;r Anf&auml;nger</h2>
+<h2 class="ew-content-title"><br />&#8203;Wired Handbuch für AnfÄnger</h2>
 
 					
 				</div>			</div>
@@ -137,7 +137,7 @@
 </div>
 <div class="ew-section ew-body-section ew-background-179"  >
 		<div class="ew-section-elements">
-				<div class="paragraph"><strong><span class="legacy-font legacy-font-size-5"><span class="legacy-font legacy-font-color-508d24">Nr. 9: Spiel beginnt und Spiel zuende</span></span></strong><br /><br /><span>Inhalt:</span><br /><span>1. &nbsp; &nbsp; &nbsp; Einf&uuml;hrung</span><br /><span>2.&nbsp; &nbsp; &nbsp; Spiel beginnt</span><br /><span>3.&nbsp; &nbsp; &nbsp; Spiel zuende<br /><br />4.</span>&nbsp; &nbsp; &nbsp;&nbsp;&#8203;Timer-Bugs (<strong><span class="legacy-font legacy-font-color-24678d">Theorie-Teil</span></strong>)<br /><br /><br />&#8203;<span class="iw-023">1. Einf&uuml;hrung</span><br /><br />Es gibt zwei Ausl&ouml;ser-Wireds, die mit dem Timer (siehe <a href="nr-8-timer-und-afk-bank.html">Nr. 8 Timer und AFK-Bank</a>) direkt verkn&uuml;pft sind. Die zwei Wireds hei&szlig;en &ldquo;Spiel beginnt&rdquo; und &ldquo;Spiel zuende&rdquo;. Sobald der Timer startet wird das als &ldquo;Spiel beginnt&rdquo; erkannt. Man kann also einige Effekte starten sobald der Timer startet. Das gleiche geht auch, wenn der Timer abgelaufen ist. Dies wird als &ldquo;Spiel zuende&rdquo; erkannt und Effekte k&ouml;nnen ausgel&ouml;st werden sobald der Timer endet. Beide Ausl&ouml;ser werden genauer erkl&auml;rt. Au&szlig;erdem werden wir auf zwei sehr wichtige Bugs (= Programmierfehler) eingehen und zeigen wie man diese vermeiden kann.&nbsp;<br /><br />&#8203;Dieser Artikel wird in einigen Punkten &uuml;ber das Grundwissen (u. a. auch &uuml;ber das fortgeschrittene Wissen) hinausgehen, um gewisse Sachverhalte begreiflicher zu machen aber auch, um zu zeigen wie weit man in die Materie eintauchen kann.<br /><br />&#8203;<span class="iw-023">2. Spiel beginnt</span><br /><br /><span>&#8203;Der Ausl&ouml;ser "Spiel beginnt" l&ouml;st aus, wenn der Timer startet. Das Wired erkennt den Timer-start automatisch, daher muss im Wired-Fenster nichts weiter eingestellt werden. Bei automatischen Games ohne Leiter verwendet man den Ausl&ouml;ser oft, um den Eingang zum Spielfeld zu &ouml;ffnen. Im Folgenden wird gezeigt wie eine einfache Warteschlange damit eingestellt werden kann.</span></div>
+				<div class="paragraph"><strong><span class="legacy-font legacy-font-size-5"><span class="legacy-font legacy-font-color-508d24">Nr. 9: Spiel beginnt und Spiel zuende</span></span></strong><br /><br /><span>Inhalt:</span><br /><span>1. &nbsp; &nbsp; &nbsp; Einführung</span><br /><span>2.&nbsp; &nbsp; &nbsp; Spiel beginnt</span><br /><span>3.&nbsp; &nbsp; &nbsp; Spiel zuende<br /><br />4.</span>&nbsp; &nbsp; &nbsp;&nbsp;&#8203;Timer-Bugs (<strong><span class="legacy-font legacy-font-color-24678d">Theorie-Teil</span></strong>)<br /><br /><br />&#8203;<span class="iw-023">1. Einführung</span><br /><br />Es gibt zwei AuslÖser-Wireds, die mit dem Timer (siehe <a href="nr-8-timer-und-afk-bank.html">Nr. 8 Timer und AFK-Bank</a>) direkt verknüpft sind. Die zwei Wireds heißen &ldquo;Spiel beginnt&rdquo; und &ldquo;Spiel zuende&rdquo;. Sobald der Timer startet wird das als &ldquo;Spiel beginnt&rdquo; erkannt. Man kann also einige Effekte starten sobald der Timer startet. Das gleiche geht auch, wenn der Timer abgelaufen ist. Dies wird als &ldquo;Spiel zuende&rdquo; erkannt und Effekte kÖnnen ausgelÖst werden sobald der Timer endet. Beide AuslÖser werden genauer erklÄrt. Außerdem werden wir auf zwei sehr wichtige Bugs (= Programmierfehler) eingehen und zeigen wie man diese vermeiden kann.&nbsp;<br /><br />&#8203;Dieser Artikel wird in einigen Punkten über das Grundwissen (u. a. auch über das fortgeschrittene Wissen) hinausgehen, um gewisse Sachverhalte begreiflicher zu machen aber auch, um zu zeigen wie weit man in die Materie eintauchen kann.<br /><br />&#8203;<span class="iw-023">2. Spiel beginnt</span><br /><br /><span>&#8203;Der AuslÖser "Spiel beginnt" lÖst aus, wenn der Timer startet. Das Wired erkennt den Timer-start automatisch, daher muss im Wired-Fenster nichts weiter eingestellt werden. Bei automatischen Games ohne Leiter verwendet man den AuslÖser oft, um den Eingang zum Spielfeld zu Öffnen. Im Folgenden wird gezeigt wie eine einfache Warteschlange damit eingestellt werden kann.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -147,7 +147,7 @@
 </div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;<span>Ziel: Einzelne Spieler sollen durch eine Warteschlange gelangen. Im Spielfeld darf pro Runde nur ein User rein. Das Spiel soll immer dann automatisch starten sobald ein Spiel zuende ist und der n&auml;chste Spieler bereit steht. Der User im Spielfeld soll am Ende des Spiels rausteleportiert werden, wenn der n&auml;chste Spieler dran kommt.</span><br /><br /><span>Das Gif zeigt wie das ganze aussehen soll:</span></div>
+<div class="paragraph"><br />&#8203;<span>Ziel: Einzelne Spieler sollen durch eine Warteschlange gelangen. Im Spielfeld darf pro Runde nur ein User rein. Das Spiel soll immer dann automatisch starten sobald ein Spiel zuende ist und der nÄchste Spieler bereit steht. Der User im Spielfeld soll am Ende des Spiels rausteleportiert werden, wenn der nÄchste Spieler dran kommt.</span><br /><br /><span>Das Gif zeigt wie das ganze aussehen soll:</span></div>
 
 
 
@@ -160,7 +160,7 @@
 
 
 
-<div class="paragraph">Die Freezeb&ouml;den sollen das Spielfeld andeuten.&nbsp;<br /><br />&#8203;Der Wired-Aufbau auf einem Blick:</div>
+<div class="paragraph">Die FreezebÖden sollen das Spielfeld andeuten.&nbsp;<br /><br />&#8203;Der Wired-Aufbau auf einem Blick:</div>
 
 
 
@@ -173,7 +173,7 @@
 
 
 
-<div class="paragraph"><span>Im Prinzip ben&ouml;tigt man vier Wired-Stapel, um allein den Eingang bzw. die Warteschlange (ohne Game) einzustellen. Hier kurz die Funktionen der vier Stapeln zusammengefasst:</span><br /><br /><span><span>1. Stapel: Erkennt, wenn der n&auml;chste Spieler wartet und startet das Spiel neu, sobald die Runde vorbei ist.</span></span><br /><br /><span>2. Stapel: Erkennt, dass das Spiel startet und &ouml;ffnet dann die T&uuml;r, falls nach einigen Sekunden keiner reinkommt schlie&szlig;t er die T&uuml;r automatisch wieder.</span><br /><br /><span>3. Stapel: Erkennt, dass ein User die T&uuml;r betritt und teleportiert ihn zum Spielfeld, au&szlig;erdem schlie&szlig;t er beim betreten die T&uuml;r damit kein weiterer Spieler rein kann.</span><br /><br /><span>4. Stapel: Dieser Stapel wird f&uuml;r das Spielende wichtig, falls keine weiteren Spieler warten. Dann wird man n&auml;mlich nicht automatisch nach drau&szlig;en gekickt sondern muss Exit schreiben.</span><br /><br /><u>Einstellungen zum 1. Stapel:</u></div>
+<div class="paragraph"><span>Im Prinzip benÖtigt man vier Wired-Stapel, um allein den Eingang bzw. die Warteschlange (ohne Game) einzustellen. Hier kurz die Funktionen der vier Stapeln zusammengefasst:</span><br /><br /><span><span>1. Stapel: Erkennt, wenn der nÄchste Spieler wartet und startet das Spiel neu, sobald die Runde vorbei ist.</span></span><br /><br /><span>2. Stapel: Erkennt, dass das Spiel startet und Öffnet dann die Tür, falls nach einigen Sekunden keiner reinkommt schließt er die Tür automatisch wieder.</span><br /><br /><span>3. Stapel: Erkennt, dass ein User die Tür betritt und teleportiert ihn zum Spielfeld, außerdem schließt er beim betreten die Tür damit kein weiterer Spieler rein kann.</span><br /><br /><span>4. Stapel: Dieser Stapel wird für das Spielende wichtig, falls keine weiteren Spieler warten. Dann wird man nÄmlich nicht automatisch nach draußen gekickt sondern muss Exit schreiben.</span><br /><br /><u>Einstellungen zum 1. Stapel:</u></div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -184,7 +184,7 @@
 
 
 
-<div class="paragraph">Zuerst wird ein Spieler wahrgenommen, der als n&auml;chstes dran ist. Dazu ben&ouml;tigen wir ein Wired vom Wiredtyp <em>Bedingungen </em>(siehe <a href="nr-3-reset-und-bedingung.html">Nr. 3: Reset und Bedingung</a>, 3. Bedingung). Wir brauchen das Wired <em>Habbo auf M&ouml;bel</em> (nicht verwechseln mit&nbsp;&#8203;<span>WIRED Bedingung: Ausl&ouml;sender Habbo steht auf M&ouml;belst&uuml;ck!).&nbsp;</span></div>
+<div class="paragraph">Zuerst wird ein Spieler wahrgenommen, der als nÄchstes dran ist. Dazu benÖtigen wir ein Wired vom Wiredtyp <em>Bedingungen </em>(siehe <a href="nr-3-reset-und-bedingung.html">Nr. 3: Reset und Bedingung</a>, 3. Bedingung). Wir brauchen das Wired <em>Habbo auf MÖbel</em> (nicht verwechseln mit&nbsp;&#8203;<span>WIRED Bedingung: AuslÖsender Habbo steht auf MÖbelstück!).&nbsp;</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -194,7 +194,7 @@
 </div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;<u>Verwendung:</u> Im Wired "<span>Habbo auf M&ouml;bel" wird das M&ouml;belst&uuml;ck ausgew&auml;hlt, worauf ein Habbo sein muss, damit der Stapel ausgef&uuml;hrt werden kann. Der Roller vor der Glast&uuml;r wird ausgew&auml;hlt.</span></div>
+<div class="paragraph"><br />&#8203;<u>Verwendung:</u> Im Wired "<span>Habbo auf MÖbel" wird das MÖbelstück ausgewÄhlt, worauf ein Habbo sein muss, damit der Stapel ausgeführt werden kann. Der Roller vor der Glastür wird ausgewÄhlt.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -203,7 +203,7 @@
 <div class="iw-001">Nur falls sich ein Habbo auf dem ausgewähltem Roller befindet kann der Stapel den Effekt auslösen.</div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;Im Wired "<span>M&ouml;belzust&auml;nde umschalten" wird der Timer ausgew&auml;hlt, die Effektzeit darf nicht auf Null bleiben. Empfohlen sind 1 oder mehr Sekunden. Grund daf&uuml;r wird im 4. Punkt "Timer-Bugs" erl&auml;utert.</span></div>
+<div class="paragraph"><br />&#8203;Im Wired "<span>MÖbelzustÄnde umschalten" wird der Timer ausgewÄhlt, die Effektzeit darf nicht auf Null bleiben. Empfohlen sind 1 oder mehr Sekunden. Grund dafür wird im 4. Punkt "Timer-Bugs" erlÄutert.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -229,7 +229,7 @@
 <div class="iw-001">Öffnet die Tür bei Spielstart und schließt sie danach wieder</div>
 </div></div>
 
-<div class="paragraph"><br />Der Ausl&ouml;ser "Spiel beginnt" erkennt automatisch, wenn der Timer startet. Der 1. Stapel (siehe oben) startet den Timer sobald ein Habbo vor der T&uuml;r steht und kein Spiel begonnen wurde. Durch den Timer-start wird dann dieser Stapel hier aktiv und &ouml;ffnet die T&uuml;r. Nach 4 Sekunden schlie&szlig;t die T&uuml;r wieder.</div>
+<div class="paragraph"><br />Der AuslÖser "Spiel beginnt" erkennt automatisch, wenn der Timer startet. Der 1. Stapel (siehe oben) startet den Timer sobald ein Habbo vor der Tür steht und kein Spiel begonnen wurde. Durch den Timer-start wird dann dieser Stapel hier aktiv und Öffnet die Tür. Nach 4 Sekunden schließt die Tür wieder.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -250,7 +250,7 @@
 
 
 
-<div class="paragraph">Bei den&nbsp;2 Effekt-Wireds wird das &ouml;ffnen und schlie&szlig;en eingestellt.</div>
+<div class="paragraph">Bei den&nbsp;2 Effekt-Wireds wird das Öffnen und schließen eingestellt.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -260,7 +260,7 @@
 </div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;Zuerst soll die T&uuml;r &ouml;ffnen. Daf&uuml;r wird im 1. Posi-Wired (Abk&uuml;rzung f&uuml;r "<span>M&ouml;belst&uuml;ck nimmt Zustand und Position ein") die T&uuml;r im ge&ouml;ffnetem Zustand ausgew&auml;hlt und gespeichert. Der Haken f&uuml;r ganz oben wird ausgew&auml;hlt. Die Effektzeit bleibt bei 0 Sekunden.</span></div>
+<div class="paragraph"><br />&#8203;Zuerst soll die Tür Öffnen. Dafür wird im 1. Posi-Wired (Abkürzung für "<span>MÖbelstück nimmt Zustand und Position ein") die Tür im geÖffnetem Zustand ausgewÄhlt und gespeichert. Der Haken für ganz oben wird ausgewÄhlt. Die Effektzeit bleibt bei 0 Sekunden.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -269,7 +269,7 @@
 <div class="iw-001">Einstellungen für den 1. Posi-Effekt</div>
 </div></div>
 
-<div class="paragraph"><br />Im 2. Posi-Wired wird die T&uuml;r auch ausgew&auml;hlt nur diesmal im geschlossenem Zustand und die Effektzeit betr&auml;gt 4 Sekunden.</div>
+<div class="paragraph"><br />Im 2. Posi-Wired wird die Tür auch ausgewÄhlt nur diesmal im geschlossenem Zustand und die Effektzeit betrÄgt 4 Sekunden.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -278,7 +278,7 @@
 <div class="iw-001">Einstellungen für den 2. Posi-Effekt</div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;Dadurch bleibt die T&uuml;r f&uuml;r 4 Sekunden offen und schlie&szlig;t dann wieder. Das Schlie&szlig;en ist daf&uuml;r gedacht, dass falls niemand reingeht die T&uuml;r automatisch schlie&szlig;t, wenn es nicht durch einen Habbo geschlossen wird. Die Effektzeit sollte nicht k&uuml;rzer als 3 Sekunden sein, weil die Roller&nbsp;<span>ca.</span> alle 2 Sekunden abrollen. Das hei&szlig;t, falls die T&uuml;r schon schlie&szlig;t bevor der User in die T&uuml;r reingerollt wird kommt er so nicht ins Spiel und muss warten.&nbsp;<br /><br /><u>Einstellungen zum 3. Stapel:</u></div>
+<div class="paragraph"><br />&#8203;Dadurch bleibt die Tür für 4 Sekunden offen und schließt dann wieder. Das Schließen ist dafür gedacht, dass falls niemand reingeht die Tür automatisch schließt, wenn es nicht durch einen Habbo geschlossen wird. Die Effektzeit sollte nicht kürzer als 3 Sekunden sein, weil die Roller&nbsp;<span>ca.</span> alle 2 Sekunden abrollen. Das heißt, falls die Tür schon schließt bevor der User in die Tür reingerollt wird kommt er so nicht ins Spiel und muss warten.&nbsp;<br /><br /><u>Einstellungen zum 3. Stapel:</u></div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -287,7 +287,7 @@
 <div class="iw-001">Schließt die Tür und Teleportiert den Spieler </div>
 </div></div>
 
-<div class="paragraph"><br />Tritt ein User auf die Glast&uuml;r soll die T&uuml;r schlie&szlig;en und der User soll zum Spielfeld teleportiert werden.</div>
+<div class="paragraph"><br />Tritt ein User auf die Glastür soll die Tür schließen und der User soll zum Spielfeld teleportiert werden.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -297,11 +297,11 @@
 </div>
 </div></div>
 
-<div class="paragraph"><br /><u><span>&#8203;</span>Verwendung<span>:</span></u>&nbsp;Das Tritt-auf Wired fixiert die Glast&uuml;r.</div>
+<div class="paragraph"><br /><u><span>&#8203;</span>Verwendung<span>:</span></u>&nbsp;Das Tritt-auf Wired fixiert die Glastür.</div>
 
-<div class="paragraph"><br />Im Teleport-Wired w&auml;hlt man aus, wo der Spieler bei Spielstart im Spielfeld sein soll.&nbsp;<span>Meistens reicht es, wenn die Effektzeit beim Teleport-Wired auf 0,5 Sekunden ist. Es kann aber unter Umst&auml;nden passieren, dass beim Spielreset mehr Zeit gebraucht wird. Das muss man dann ber&uuml;cksichtigen und kann die Effektzeit auf sein Spiel anpassen.<br /><br />Falls man eine andere Methode verwendet in dem der Timer sp&auml;ter starten soll, muss man darauf achten, dass man beim Timer start nicht schon auf die Freeze B&ouml;den steht. In diesem Fall w&auml;re es m&ouml;glich das, durch die Effektzeit vom Teleport-Wired zu umgehen. Das betrifft nat&uuml;rlich nur die, die den Byebye Boden im Raum haben (siehe&nbsp;</span><a href="nr-8-timer-und-afk-bank.html">Nr. 8: Timer und AFK-Bank</a><span>).</span></div>
+<div class="paragraph"><br />Im Teleport-Wired wÄhlt man aus, wo der Spieler bei Spielstart im Spielfeld sein soll.&nbsp;<span>Meistens reicht es, wenn die Effektzeit beim Teleport-Wired auf 0,5 Sekunden ist. Es kann aber unter UmstÄnden passieren, dass beim Spielreset mehr Zeit gebraucht wird. Das muss man dann berücksichtigen und kann die Effektzeit auf sein Spiel anpassen.<br /><br />Falls man eine andere Methode verwendet in dem der Timer spÄter starten soll, muss man darauf achten, dass man beim Timer start nicht schon auf die Freeze BÖden steht. In diesem Fall wÄre es mÖglich das, durch die Effektzeit vom Teleport-Wired zu umgehen. Das betrifft natürlich nur die, die den Byebye Boden im Raum haben (siehe&nbsp;</span><a href="nr-8-timer-und-afk-bank.html">Nr. 8: Timer und AFK-Bank</a><span>).</span></div>
 
-<div class="paragraph"><br />&#8203;<span>&#8203;Beim Posi-Wired wird die T&uuml;r fixiert, einen haken ganz oben bei "Aktueller M&ouml;bel Zustand" gesetzt und die Effektzeit auf 0,5 Sekunden eingestellt. D</span><span>abei&nbsp;muss&nbsp;</span><span>die T&uuml;r beim Speichern zu sein.</span></div>
+<div class="paragraph"><br />&#8203;<span>&#8203;Beim Posi-Wired wird die Tür fixiert, einen haken ganz oben bei "Aktueller MÖbel Zustand" gesetzt und die Effektzeit auf 0,5 Sekunden eingestellt. D</span><span>abei&nbsp;muss&nbsp;</span><span>die Tür beim Speichern zu sein.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -310,7 +310,7 @@
 <div class="iw-001">Die Effektzeit vom Posi-Wired beträgt 0,5 s</div>
 </div></div>
 
-<div class="paragraph"><br /><u><strong><span class="legacy-font legacy-font-color-24678d">&#8203;Hintergrundwissen</span></strong></u><br /><br />Die Effektzeiten vom Teleport- und Posi-Wired sind aus einem bestimmten Grund nicht auf 0 Sekunden gesetzt. Setzt man die Effektzeit beim Posi-Wired auf 0 Sekunden passiert es manchmal, dass die T&uuml;r aufbleibt. Ein Grund f&uuml;r diesen Bug h&auml;ngt mit fehlerhaftem Einstellen zusammen. Da das mit Bedingungen zusammenh&auml;ngt werden wir die genaue Erkl&auml;rung im fortgeschrittenem Teil behandeln. Viele Wired-Techniker weisen aber noch auf einen anderen Grund hin. Demnach soll dieser Fehler auch von Habbo selbst kommen (es kann auch sein, dass das bei einer anderen Wiredversion noch so war). Fakt ist jedoch, dass dieser Bug umgangen werden kann, entweder durch die Effektzeit-Erh&ouml;hung oder wie oben erw&auml;hnt durch eine andere M&ouml;glichkeit, die wir im <span>fortgeschrittenem Teil</span> ansprechen werden.&nbsp;<br /><br />&#8203;Das Teleportieren muss auf diesen Timing angepasst werden, daher betr&auml;gt die Effektzeit dort auch 0,5 s. Ansonsten w&auml;re der User weg bevor die T&uuml;r zu ist und es g&auml;be eine ganz kurze Zeit in der noch jemand auf die Glast&uuml;r treten k&ouml;nnte. Wenn der User aber nach 0,5 s teleportiert wird blockiert er den Weg zur T&uuml;r bis sie geschlossen wird. Daf&uuml;r muss das Durchlaufen im Raum deaktiviert sein.</div>
+<div class="paragraph"><br /><u><strong><span class="legacy-font legacy-font-color-24678d">&#8203;Hintergrundwissen</span></strong></u><br /><br />Die Effektzeiten vom Teleport- und Posi-Wired sind aus einem bestimmten Grund nicht auf 0 Sekunden gesetzt. Setzt man die Effektzeit beim Posi-Wired auf 0 Sekunden passiert es manchmal, dass die Tür aufbleibt. Ein Grund für diesen Bug hÄngt mit fehlerhaftem Einstellen zusammen. Da das mit Bedingungen zusammenhÄngt werden wir die genaue ErklÄrung im fortgeschrittenem Teil behandeln. Viele Wired-Techniker weisen aber noch auf einen anderen Grund hin. Demnach soll dieser Fehler auch von Habbo selbst kommen (es kann auch sein, dass das bei einer anderen Wiredversion noch so war). Fakt ist jedoch, dass dieser Bug umgangen werden kann, entweder durch die Effektzeit-ErhÖhung oder wie oben erwÄhnt durch eine andere MÖglichkeit, die wir im <span>fortgeschrittenem Teil</span> ansprechen werden.&nbsp;<br /><br />&#8203;Das Teleportieren muss auf diesen Timing angepasst werden, daher betrÄgt die Effektzeit dort auch 0,5 s. Ansonsten wÄre der User weg bevor die Tür zu ist und es gÄbe eine ganz kurze Zeit in der noch jemand auf die Glastür treten kÖnnte. Wenn der User aber nach 0,5 s teleportiert wird blockiert er den Weg zur Tür bis sie geschlossen wird. Dafür muss das Durchlaufen im Raum deaktiviert sein.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -328,7 +328,7 @@
 <div class="iw-001">Spiel verlassen durch Exit</div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;Exit ist eine Grundeinstellung und sollte (fast) immer bei automatischen Games eingebaut werden. Hier hat diese Einstellung eine noch wichtigere Bedeutung als normalerweise. Denn man wird nicht immer automatisch aus dem Spielfeld gekickt, wenn das Spiel zuende ist. Sondern nur dann, wenn jemand auf der Warteschlange als n&auml;chstes dran kommt.<br />&#8203;Falls keiner auf der Warteschlange ist bleibt man im Game und muss Exit sagen, um raus zu kommen. Nat&uuml;rlich kann man einstellen, dass man immer bei Spielende rausteleportiert wird aber dazu ben&ouml;tigt man Wireds, die noch nicht betrachtet wurden.</div>
+<div class="paragraph"><br />&#8203;Exit ist eine Grundeinstellung und sollte (fast) immer bei automatischen Games eingebaut werden. Hier hat diese Einstellung eine noch wichtigere Bedeutung als normalerweise. Denn man wird nicht immer automatisch aus dem Spielfeld gekickt, wenn das Spiel zuende ist. Sondern nur dann, wenn jemand auf der Warteschlange als nÄchstes dran kommt.<br />&#8203;Falls keiner auf der Warteschlange ist bleibt man im Game und muss Exit sagen, um raus zu kommen. Natürlich kann man einstellen, dass man immer bei Spielende rausteleportiert wird aber dazu benÖtigt man Wireds, die noch nicht betrachtet wurden.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -347,7 +347,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph">Im Teleport-Wired w&auml;hlt man den Anfang der Warteschlange aus oder den ByeBye Boden.</div>
+<div class="paragraph">Im Teleport-Wired wÄhlt man den Anfang der Warteschlange aus oder den ByeBye Boden.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -356,7 +356,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph"><br />Diese Warteschlange ist nat&uuml;rlich nur eine von sehr vielen M&ouml;glichen Varianten.<br /><br />&#8203;<br />&#8203;<span class="iw-023">3. Spiel zuende<br /><br />&#8203;</span><span>Das Spiel zuende Wired h&auml;tte man theoretisch auch als Ausl&ouml;ser verwenden k&ouml;nnen, um die T&uuml;r am Ende des Spiels zu &ouml;ffnen. Jedoch w&uuml;rde das zu Bugs f&uuml;hren. Der Bug wird im n&auml;chsten Abschnitt unter 4. Timer-Bugs behandelt. Wir zeigen trotzdem wie man das einstellen w&uuml;rde, damit man die Funktion des Wireds versteht.</span></div>
+<div class="paragraph"><br />Diese Warteschlange ist natürlich nur eine von sehr vielen MÖglichen Varianten.<br /><br />&#8203;<br />&#8203;<span class="iw-023">3. Spiel zuende<br /><br />&#8203;</span><span>Das Spiel zuende Wired hÄtte man theoretisch auch als AuslÖser verwenden kÖnnen, um die Tür am Ende des Spiels zu Öffnen. Jedoch würde das zu Bugs führen. Der Bug wird im nÄchsten Abschnitt unter 4. Timer-Bugs behandelt. Wir zeigen trotzdem wie man das einstellen würde, damit man die Funktion des Wireds versteht.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-009">
 <a>
@@ -366,7 +366,7 @@
 </div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;<u>Ziel:</u>&nbsp;Eine Glast&uuml;r soll sich nach Beenden des Timers &ouml;ffnen.</div>
+<div class="paragraph"><br />&#8203;<u>Ziel:</u>&nbsp;Eine Glastür soll sich nach Beenden des Timers Öffnen.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -375,7 +375,7 @@
 <div class="iw-001">Sobald der Timer endet öffnet sich die Glastür durch die Wireds</div>
 </div></div>
 
-<div class="paragraph"><br /><u>Verwendung:</u> Im Spiel zuende Wired muss nichts eingestellt werden genauso wie beim Spiel beginnt Wired. Das Wired wird Effekte erst dann ausl&ouml;sen, wenn der Timer abgelaufen ist.</div>
+<div class="paragraph"><br /><u>Verwendung:</u> Im Spiel zuende Wired muss nichts eingestellt werden genauso wie beim Spiel beginnt Wired. Das Wired wird Effekte erst dann auslÖsen, wenn der Timer abgelaufen ist.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -384,11 +384,11 @@
 <div class="iw-001">Das Wired funktioniert automatisch</div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;Im Posi-Wired wird dann nur noch gespeichert, dass die T&uuml;r ge&ouml;ffnet wird.<br /></div>
+<div class="paragraph"><br />&#8203;Im Posi-Wired wird dann nur noch gespeichert, dass die Tür geÖffnet wird.<br /></div>
 
-<h2 class="ew-content-title"><br /><br /><span class="legacy-font legacy-font-color-24678d">&#8203;Theorie-Teil (Hintergrundwissen auch f&uuml;r Profis)</span></h2>
+<h2 class="ew-content-title"><br /><br /><span class="legacy-font legacy-font-color-24678d">&#8203;Theorie-Teil (Hintergrundwissen auch für Profis)</span></h2>
 
-<div class="paragraph"><span>&#8203;&#8203;</span><span class="iw-023">4. Timer-Bugs</span><br /><br />In diesem Abschnitt besch&auml;ftigen wir uns mit zwei Bugs, die mit dem Timer in Verbindung stehen. Im 1. Fall wird erkl&auml;rt werden wieso man die T&uuml;r bei der Warteschlange durch den Timer-Start &ouml;ffnet und nicht schon, wenn der Timer sich beendet also bei Spielende. Im 2. Fall wird gezeigt weshalb&nbsp;<span>die Effektzeit</span> f&uuml;r den Timer-Start im M&ouml;belzust&auml;nde umschalten Wired h&ouml;her sein muss als 0 Sekunden und wieso sich der Timer manchmal beim Starten aufh&auml;ngt.<br /><br /><strong><span class="legacy-font legacy-font-size-4">1. Der Timer-zuende-Bug:</span></strong><br /><br />Wenn der Timer endet wird das normalerweise vom Ausl&ouml;ser Spiel zuende erkannt. Es gibt aber ein Fall indem das nicht passiert. N&auml;mlich dann, wenn sich ein Spieler im Raum befindet und eine Spielrunde bzw. den Timer startet und danach den Raum verl&auml;sst, sodass niemand mehr im Raum ist und der Timer weiter l&auml;uft. In einem Raum ohne Habbos werden <span>nach ca. 30 - 45 Sekunden&nbsp;</span>s&auml;mtliche Funktionen deaktiviert (wir bezeichnen dies als "Funktionsdeaktivierung"). Das hei&szlig;t auch die Wireds und der Timer sind davon betroffen und werden sozusagen angehalten. Somit wird der Ausl&ouml;ser Spiel zuende nicht aktiv und l&ouml;st nicht den Effekt aus, der die T&uuml;r f&uuml;r die Warteschlange &ouml;ffnet.&nbsp;<br /><br />Die Funktionsdeaktivierung taucht auch dann auf, wenn man den Bodenlayout Editor speichert. Mit dem Unterschied, dass man keine ca. 30 Sekunden warten muss. Damit reloadet der Raum vollst&auml;ndig. Das ist der unterschied zum Raum neu betreten, wodurch nicht wirklich was resettet wird. M&ouml;chte man den Raum mit dem Editor reloaden, sollte man darauf achten, dass Wireds nicht grade am Ausl&ouml;sen sind oder Ausl&ouml;ser grade etwas aktivieren, sonst k&ouml;nnten Bugs auftreten, da die Effekte durch das Neuladen gestoppt werden. Im folgendem Gif kann man sehen wie der Timer der noch l&auml;uft durchs Neuladen resettet wird.<br />&#8203;</div>
+<div class="paragraph"><span>&#8203;&#8203;</span><span class="iw-023">4. Timer-Bugs</span><br /><br />In diesem Abschnitt beschÄftigen wir uns mit zwei Bugs, die mit dem Timer in Verbindung stehen. Im 1. Fall wird erklÄrt werden wieso man die Tür bei der Warteschlange durch den Timer-Start Öffnet und nicht schon, wenn der Timer sich beendet also bei Spielende. Im 2. Fall wird gezeigt weshalb&nbsp;<span>die Effektzeit</span> für den Timer-Start im MÖbelzustÄnde umschalten Wired hÖher sein muss als 0 Sekunden und wieso sich der Timer manchmal beim Starten aufhÄngt.<br /><br /><strong><span class="legacy-font legacy-font-size-4">1. Der Timer-zuende-Bug:</span></strong><br /><br />Wenn der Timer endet wird das normalerweise vom AuslÖser Spiel zuende erkannt. Es gibt aber ein Fall indem das nicht passiert. NÄmlich dann, wenn sich ein Spieler im Raum befindet und eine Spielrunde bzw. den Timer startet und danach den Raum verlÄsst, sodass niemand mehr im Raum ist und der Timer weiter lÄuft. In einem Raum ohne Habbos werden <span>nach ca. 30 - 45 Sekunden&nbsp;</span>sÄmtliche Funktionen deaktiviert (wir bezeichnen dies als "Funktionsdeaktivierung"). Das heißt auch die Wireds und der Timer sind davon betroffen und werden sozusagen angehalten. Somit wird der AuslÖser Spiel zuende nicht aktiv und lÖst nicht den Effekt aus, der die Tür für die Warteschlange Öffnet.&nbsp;<br /><br />Die Funktionsdeaktivierung taucht auch dann auf, wenn man den Bodenlayout Editor speichert. Mit dem Unterschied, dass man keine ca. 30 Sekunden warten muss. Damit reloadet der Raum vollstÄndig. Das ist der unterschied zum Raum neu betreten, wodurch nicht wirklich was resettet wird. MÖchte man den Raum mit dem Editor reloaden, sollte man darauf achten, dass Wireds nicht grade am AuslÖsen sind oder AuslÖser grade etwas aktivieren, sonst kÖnnten Bugs auftreten, da die Effekte durch das Neuladen gestoppt werden. Im folgendem Gif kann man sehen wie der Timer der noch lÄuft durchs Neuladen resettet wird.<br />&#8203;</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -397,13 +397,13 @@
 <div class="iw-001">Beim vollständigen Raumreload taucht die Funktionsdeaktivierung auf</div>
 </div></div>
 
-<div class="paragraph"><br />Da man also den Ausl&ouml;ser Spiel zuende nicht so einfach nehmen kann, w&auml;hlt man oft die Variante, in dem der Timer startet sobald jemand vor der Glast&uuml;r steht. Dann wird der Spielstart genutzt, um die T&uuml;r zu &ouml;ffnen. Jedoch verbirgt sich im Spielstart ebenfalls ein spezieller Bug, den wir "Timer-start-Bug" nennen.</div>
+<div class="paragraph"><br />Da man also den AuslÖser Spiel zuende nicht so einfach nehmen kann, wÄhlt man oft die Variante, in dem der Timer startet sobald jemand vor der Glastür steht. Dann wird der Spielstart genutzt, um die Tür zu Öffnen. Jedoch verbirgt sich im Spielstart ebenfalls ein spezieller Bug, den wir "Timer-start-Bug" nennen.</div>
 
 <div><div id="176915839236844571" align="left" class="wcustomhtml iw-008"><a id="92"></a></div>
 
 </div>
 
-<div class="paragraph"><br /><span class="legacy-font legacy-font-size-4"><strong>2. Der Timer-Start-Bug:</strong></span><br /><br />Manchmal kann es passieren, dass der Timer nicht richtig startet und direkt beendet wird. Ob dieser Bug auftaucht h&auml;ngt von verschiedenen Faktoren ab. Nicht alle k&ouml;nnen hier behandelt werden, da man nicht immer sicher sein kann, dass auch alle Faktoren eingeschlossen wurden. Wir werden stattdessen die wichtigsten Faktoren aufzeigen und grunds&auml;tzlich erl&auml;utern wie dieser Bug zustande kommt und wie man ihn vermeiden kann.&nbsp;Vorher muss man aber noch einige technische Dinge &uuml;ber Timer und Wireds verstehen:<br /><br />Sobald Timer gestarten werden brauchen sie immer eine kurze Zeit, um richtig starten zu k&ouml;nnen. Diese Zeit ist die "Resetzeit". So etwas gibt es auch bei den Wireds, sie reseten sich, damit sie wieder neu funktionieren. Ansonsten w&auml;ren Wireds nur einmalig verwendbar. Ganz besonders tritt ein Reset&nbsp; bei dem Ausl&ouml;ser Effekt wiederholen auf, da in diesem Wired selbst auch ein Timer vorhanden ist.&nbsp;</div>
+<div class="paragraph"><br /><span class="legacy-font legacy-font-size-4"><strong>2. Der Timer-Start-Bug:</strong></span><br /><br />Manchmal kann es passieren, dass der Timer nicht richtig startet und direkt beendet wird. Ob dieser Bug auftaucht hÄngt von verschiedenen Faktoren ab. Nicht alle kÖnnen hier behandelt werden, da man nicht immer sicher sein kann, dass auch alle Faktoren eingeschlossen wurden. Wir werden stattdessen die wichtigsten Faktoren aufzeigen und grundsÄtzlich erlÄutern wie dieser Bug zustande kommt und wie man ihn vermeiden kann.&nbsp;Vorher muss man aber noch einige technische Dinge über Timer und Wireds verstehen:<br /><br />Sobald Timer gestarten werden brauchen sie immer eine kurze Zeit, um richtig starten zu kÖnnen. Diese Zeit ist die "Resetzeit". So etwas gibt es auch bei den Wireds, sie reseten sich, damit sie wieder neu funktionieren. Ansonsten wÄren Wireds nur einmalig verwendbar. Ganz besonders tritt ein Reset&nbsp; bei dem AuslÖser Effekt wiederholen auf, da in diesem Wired selbst auch ein Timer vorhanden ist.&nbsp;</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -412,7 +412,7 @@
 <div class="iw-001">Effekt wiederholen besitzt einen Timer und resetet sich immer nach der eingestellten Zeit</div>
 </div></div>
 
-<div class="paragraph"><br />Die Reset-Zeit des Countdown-Timers kann sich mit der Reset-Zeit der Wireds &uuml;berschneiden. Das spielt dann eine gro&szlig;e Rolle, wenn ein Wired wie Effekt wiederholen zum Ausl&ouml;sen des Spielstarts verwendet wird. Interessanterweise taucht der Timer-start-Bug besonders dann auf, wenn man Effekt wiederholen zum Ausl&ouml;sen des Spielstarts verwendet und die Ausl&ouml;sezeit h&ouml;her stellt. Der Timer scheint also dann anf&auml;llig f&uuml;r den Bug zu sein, wenn sich die Reset-Zeiten &uuml;berschneiden.&nbsp; Das w&uuml;rde erkl&auml;ren, wieso der Timer besser startet, wenn die Effektzeit von M&ouml;belzust&auml;nde umschalten auf 0,5 Sekunden oder h&ouml;her ist. Dadurch w&uuml;rden sich die Reset-Zeiten weniger &uuml;berschneiden, da dann n&auml;mlich der Timer sp&auml;ter gestartet wird und den Reset sp&auml;ter durchf&uuml;hrt als der Ausl&ouml;ser.<br /><br />Das alleine reicht aber noch nicht aus, damit der Timer Bugt, wie vorhin erw&auml;hnt gibt es mehrere Faktoren, die den Bug erst m&ouml;glich machen. Dabei spielen M&ouml;belst&uuml;cke im allgemeinen eine Rolle, die auf den Timer-Start reagieren wie z. B. <span>Banzai oder&nbsp;</span>ByeBye B&ouml;den (siehe&nbsp;<a href="nr-8-timer-und-afk-bank.html">Nr. 8: Timer und AFK-Bank</a>, 3. AFK-Bank).&nbsp;<br />&#8203;</div>
+<div class="paragraph"><br />Die Reset-Zeit des Countdown-Timers kann sich mit der Reset-Zeit der Wireds überschneiden. Das spielt dann eine große Rolle, wenn ein Wired wie Effekt wiederholen zum AuslÖsen des Spielstarts verwendet wird. Interessanterweise taucht der Timer-start-Bug besonders dann auf, wenn man Effekt wiederholen zum AuslÖsen des Spielstarts verwendet und die AuslÖsezeit hÖher stellt. Der Timer scheint also dann anfÄllig für den Bug zu sein, wenn sich die Reset-Zeiten überschneiden.&nbsp; Das würde erklÄren, wieso der Timer besser startet, wenn die Effektzeit von MÖbelzustÄnde umschalten auf 0,5 Sekunden oder hÖher ist. Dadurch würden sich die Reset-Zeiten weniger überschneiden, da dann nÄmlich der Timer spÄter gestartet wird und den Reset spÄter durchführt als der AuslÖser.<br /><br />Das alleine reicht aber noch nicht aus, damit der Timer Bugt, wie vorhin erwÄhnt gibt es mehrere Faktoren, die den Bug erst mÖglich machen. Dabei spielen MÖbelstücke im allgemeinen eine Rolle, die auf den Timer-Start reagieren wie z. B. <span>Banzai oder&nbsp;</span>ByeBye BÖden (siehe&nbsp;<a href="nr-8-timer-und-afk-bank.html">Nr. 8: Timer und AFK-Bank</a>, 3. AFK-Bank).&nbsp;<br />&#8203;</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -421,7 +421,7 @@
 <div class="iw-001">Es gibt Möbelstücke, die auf den Start und Ende des Timers reagieren</div>
 </div></div>
 
-<div class="paragraph"><br />Das Wired Spiel beginnt reagiert auch auf den Timer, wenn er startet. Um den Bug zu erzeugen, ben&ouml;tigt man also <span>Effekt wiederholen als Ausl&ouml;ser f&uuml;r den Spielstart,&nbsp;</span>ein M&ouml;belst&uuml;ck, der zumindest auf den Spielstart reagiert und das Wired Spiel beginnt, der nur auf den Spielstart reagiert. In dieser Zusammensetzung passiert der Bug sehr h&auml;ufig. So ist es sogar m&ouml;glich den Timer st&auml;ndig zu stoppen, wenn er startet. Das folgende Gif zeigt gegen Ende hin (kein Standbild!), dass der Timer so schnell hintereinander fehlstartet, dass der Banzai Boden am leuchten bleibt und die Zeitanzeige auf 00:30 festsitzt:<br />&#8203;</div>
+<div class="paragraph"><br />Das Wired Spiel beginnt reagiert auch auf den Timer, wenn er startet. Um den Bug zu erzeugen, benÖtigt man also <span>Effekt wiederholen als AuslÖser für den Spielstart,&nbsp;</span>ein MÖbelstück, der zumindest auf den Spielstart reagiert und das Wired Spiel beginnt, der nur auf den Spielstart reagiert. In dieser Zusammensetzung passiert der Bug sehr hÄufig. So ist es sogar mÖglich den Timer stÄndig zu stoppen, wenn er startet. Das folgende Gif zeigt gegen Ende hin (kein Standbild!), dass der Timer so schnell hintereinander fehlstartet, dass der Banzai Boden am leuchten bleibt und die Zeitanzeige auf 00:30 festsitzt:<br />&#8203;</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -430,7 +430,7 @@
 <div class="iw-001">Der Timer wird so oft hintereinander fehlgestartet, dass die Banzai Fliese am Leuchten bleibt</div>
 </div></div>
 
-<div class="paragraph"><br />&#8203;Die Erkl&auml;rung wie man das genau nachmacht w&uuml;rde den Rahmen hier sprengen, es ist nur wichtig zu wissen welche Faktoren den Bug beg&uuml;nstigen. Die M&ouml;belst&uuml;cke (Banzai/ByeBye/Spiel beginnt) fragen den Timer nach seinen Stand ab und reagieren entsprechend darauf, es scheint so zu sein, dass der Timer bei vielen verschiedenen Abfragen &uuml;berfordert ist und das Reseten nicht mehr richtig ausf&uuml;hren kann, besonders dann, wenn dieser sich mit dem Reseten des Ausl&ouml;sers &uuml;berschneidet.<br /><br />Wenn man den Ausl&ouml;ser Tritt-auf verwendet passiert der Bug im Idealfall zu genau 50 % weniger. Schaut dazu den n&auml;chsten Gif an:<br /><br /></div>
+<div class="paragraph"><br />&#8203;Die ErklÄrung wie man das genau nachmacht würde den Rahmen hier sprengen, es ist nur wichtig zu wissen welche Faktoren den Bug begünstigen. Die MÖbelstücke (Banzai/ByeBye/Spiel beginnt) fragen den Timer nach seinen Stand ab und reagieren entsprechend darauf, es scheint so zu sein, dass der Timer bei vielen verschiedenen Abfragen überfordert ist und das Reseten nicht mehr richtig ausführen kann, besonders dann, wenn dieser sich mit dem Reseten des AuslÖsers überschneidet.<br /><br />Wenn man den AuslÖser Tritt-auf verwendet passiert der Bug im Idealfall zu genau 50 % weniger. Schaut dazu den nÄchsten Gif an:<br /><br /></div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -439,9 +439,9 @@
 <div class="iw-001">Mit dem Auslöser Tritt-auf passiert der Bug nur jedes 2. mal</div>
 </div></div>
 
-<div class="paragraph"><br />Wer gut aufgepasst hat hat bemerkt, dass der Timer zuerst auf 00:00 war und beim 1. herauf treten auf 00:30 gesprungen ist aber nicht gestartet hat. Wenn der Timer normal abl&auml;uft bleibt er auf 00:00 stehen und im besten Fall wird er bei Spielstart auf 00:30 springen und direkt starten. Hier jedoch hat der Start gebugt. Erst beim 2. herauf treten wurde er gestarten. Wenn er dann nochmal abl&auml;uft bleibt er wieder auf 00:00 stehen und beim herauf treten passiert der Bug oft nochmal. Also jedes 2. mal, falls es keine anderen St&ouml;rungen oder beg&uuml;nstigende Faktoren gibt.<br /><br />&#8203;Je nach Zusammensetzung kann der Bug also anders aussehen, um genauere Aussagen treffen zu k&ouml;nnen wie der Bug wirklich Zustande kommt m&uuml;sste man die Programmierung von Habbo kennen, was uns leider nicht m&ouml;glich ist. Aber wichtiger ist, dass man den Bug sehr gut umgehen kann, wenn die Effektzeit von M&ouml;belzust&auml;nde umschalten h&ouml;her als 0 oder auch 0,5 Sekunden liegt. Au&szlig;erdem kann man darauf achten, dass man einiges im Raum wegl&auml;sst oder weniger verwendet, z. B. keine ByeBye B&ouml;den verwenden stattdessen was anderes oder statt Spiel beginnt andere Ausl&ouml;ser benutzen, wichtig ist falls man Effekt wiederholen verwenden m&ouml;chte f&uuml;r den Spielstart, dass dieser auf 0,5 Sekunden gesetzt ist. Es m&uuml;ssen nicht auf alle Faktoren verzichtet werden, es reicht oft, wenn nur eins Fehlt damit der Bug nicht zu oft auftaucht. Meistens reicht aber die Erh&ouml;hung der Effektzeit. Leider gibt es aber keine 100 %ige Garantie, dass der Timer immer perfekt laufen wird, da man nicht alle Einfl&uuml;sse unbedingt ber&uuml;cksichtigen kann.<br />&#8203;</div>
+<div class="paragraph"><br />Wer gut aufgepasst hat hat bemerkt, dass der Timer zuerst auf 00:00 war und beim 1. herauf treten auf 00:30 gesprungen ist aber nicht gestartet hat. Wenn der Timer normal ablÄuft bleibt er auf 00:00 stehen und im besten Fall wird er bei Spielstart auf 00:30 springen und direkt starten. Hier jedoch hat der Start gebugt. Erst beim 2. herauf treten wurde er gestarten. Wenn er dann nochmal ablÄuft bleibt er wieder auf 00:00 stehen und beim herauf treten passiert der Bug oft nochmal. Also jedes 2. mal, falls es keine anderen StÖrungen oder begünstigende Faktoren gibt.<br /><br />&#8203;Je nach Zusammensetzung kann der Bug also anders aussehen, um genauere Aussagen treffen zu kÖnnen wie der Bug wirklich Zustande kommt müsste man die Programmierung von Habbo kennen, was uns leider nicht mÖglich ist. Aber wichtiger ist, dass man den Bug sehr gut umgehen kann, wenn die Effektzeit von MÖbelzustÄnde umschalten hÖher als 0 oder auch 0,5 Sekunden liegt. Außerdem kann man darauf achten, dass man einiges im Raum weglÄsst oder weniger verwendet, z. B. keine ByeBye BÖden verwenden stattdessen was anderes oder statt Spiel beginnt andere AuslÖser benutzen, wichtig ist falls man Effekt wiederholen verwenden mÖchte für den Spielstart, dass dieser auf 0,5 Sekunden gesetzt ist. Es müssen nicht auf alle Faktoren verzichtet werden, es reicht oft, wenn nur eins Fehlt damit der Bug nicht zu oft auftaucht. Meistens reicht aber die ErhÖhung der Effektzeit. Leider gibt es aber keine 100 %ige Garantie, dass der Timer immer perfekt laufen wird, da man nicht alle Einflüsse unbedingt berücksichtigen kann.<br />&#8203;</div>
 
-<div class="paragraph"><strong><span class="legacy-font legacy-font-size-5 legacy-font-color-8d2424">Zusammenfassung, was ist wichtig?</span></strong><ul><li><strong>&#8203;Spiel beginnt und Spiel zuende sind 2 Ausl&ouml;ser, die sich direkt auf den Timer beziehen und in denen man nichts weiter einstellen muss</strong></li><li><strong>Spiel beginnt l&ouml;st Effekte aus, sobald der Timer startet</strong></li><li><strong>Spiel zuende l&ouml;st Effekte aus, sobald der Timer abgelaufen ist</strong></li><li><strong>Spiel beginnt wird oft verwendet statt Spiel zuende, um eine Eingangst&uuml;r bei einer Warteschlange zu &ouml;ffnen</strong></li><li><strong>Die Bedingung Habbo auf M&ouml;bel wird bei Warteschlangen verwendet, um zu erkennen ob ein User vor der T&uuml;r steht</strong></li><li><strong>Damit der Timer richtig startet muss die Effektzeit von M&ouml;belzust&auml;nde umschalten immer &uuml;ber (!) 0 oder 0,5 Sekunden liegen und die Ausl&ouml;sezeit (sofern man solche Ausl&ouml;ser gebraucht) so niedrig wie m&ouml;glich sein, am besten auf 0,5 Sekunden</strong></li><li><strong>Bei Warteschlangen ist es wichtig das Durchlaufen immer auszuschalten</strong></li><li><strong>Die Eingangst&uuml;r sollte beim betreten nach 0,5 Sekunden geschlossen werden und das Teleportieren sollte ebenfalls nach 0,5 Sekunden passieren</strong></li><li><strong>Das Rausteleportieren nach einer Spielrunde passiert automatisch, wenn ein User bei der Warteschlange wartet, falls man die Methode verwendet wie in Lektion 9 beschrieben</strong></li><li><strong>Wenn keiner bei der Warteschlange wartet wird man nicht automatisch nach einer Spielrunde rausteleportiert und muss das "Exit-Wired" verwenden</strong></li></ul><br /><span class="legacy-font legacy-font-size-5"><strong><span class="legacy-font legacy-font-color-8d2424">Extra Zusammenfassung des Theorie-Teils:<br />&#8203;</span></strong><br /></span><ul><li><strong>Wenn sich im Raum keiner mehr befindet tritt nach ca. 30 - 45 Sekunden eine Funktionsdeaktivierung auf, das bedeutet alle Funktionen (auch Wireds und Countdown-Timer) werden gestoppt</strong></li><li><strong>Die&nbsp;<span>Funktionsdeaktivierung taucht auch auf, wenn der Bodenlayout Editor gespeichert wird</span></strong></li><li><strong>Wenn ein User den Timer startet und den Raum verl&auml;sst (z. B. wegen Verbindungsfehler etc.) und er der letzte im Raum war kommt es zu Bugs, wenn etwas&nbsp;<span>nach Spiel</span><span>ende</span> passieren&nbsp;<span>soll, weil dann die Funktionsdeaktivierung auftritt</span></strong></li><li><strong><span>&#8203;Verschiedene M&ouml;bel wie z. B. ByeBye oder Banzai B&ouml;den reagieren auf den Start bzw. Ende des Timers und k&ouml;nnen den Timer-Start behindern, sodass dieser direkt danach wieder beendet</span></strong></li><li><strong><span>Es gibt verschiedene Faktoren, die den Timer beim Starten Buggen k&ouml;nnen, die beste Methode ist daher die Effektzeit von M&ouml;belzust&auml;nde umschalten zu erh&ouml;hen</span><span>&#8203;</span></strong></li></ul></div>
+<div class="paragraph"><strong><span class="legacy-font legacy-font-size-5 legacy-font-color-8d2424">Zusammenfassung, was ist wichtig?</span></strong><ul><li><strong>&#8203;Spiel beginnt und Spiel zuende sind 2 AuslÖser, die sich direkt auf den Timer beziehen und in denen man nichts weiter einstellen muss</strong></li><li><strong>Spiel beginnt lÖst Effekte aus, sobald der Timer startet</strong></li><li><strong>Spiel zuende lÖst Effekte aus, sobald der Timer abgelaufen ist</strong></li><li><strong>Spiel beginnt wird oft verwendet statt Spiel zuende, um eine Eingangstür bei einer Warteschlange zu Öffnen</strong></li><li><strong>Die Bedingung Habbo auf MÖbel wird bei Warteschlangen verwendet, um zu erkennen ob ein User vor der Tür steht</strong></li><li><strong>Damit der Timer richtig startet muss die Effektzeit von MÖbelzustÄnde umschalten immer über (!) 0 oder 0,5 Sekunden liegen und die AuslÖsezeit (sofern man solche AuslÖser gebraucht) so niedrig wie mÖglich sein, am besten auf 0,5 Sekunden</strong></li><li><strong>Bei Warteschlangen ist es wichtig das Durchlaufen immer auszuschalten</strong></li><li><strong>Die Eingangstür sollte beim betreten nach 0,5 Sekunden geschlossen werden und das Teleportieren sollte ebenfalls nach 0,5 Sekunden passieren</strong></li><li><strong>Das Rausteleportieren nach einer Spielrunde passiert automatisch, wenn ein User bei der Warteschlange wartet, falls man die Methode verwendet wie in Lektion 9 beschrieben</strong></li><li><strong>Wenn keiner bei der Warteschlange wartet wird man nicht automatisch nach einer Spielrunde rausteleportiert und muss das "Exit-Wired" verwenden</strong></li></ul><br /><span class="legacy-font legacy-font-size-5"><strong><span class="legacy-font legacy-font-color-8d2424">Extra Zusammenfassung des Theorie-Teils:<br />&#8203;</span></strong><br /></span><ul><li><strong>Wenn sich im Raum keiner mehr befindet tritt nach ca. 30 - 45 Sekunden eine Funktionsdeaktivierung auf, das bedeutet alle Funktionen (auch Wireds und Countdown-Timer) werden gestoppt</strong></li><li><strong>Die&nbsp;<span>Funktionsdeaktivierung taucht auch auf, wenn der Bodenlayout Editor gespeichert wird</span></strong></li><li><strong>Wenn ein User den Timer startet und den Raum verlÄsst (z. B. wegen Verbindungsfehler etc.) und er der letzte im Raum war kommt es zu Bugs, wenn etwas&nbsp;<span>nach Spiel</span><span>ende</span> passieren&nbsp;<span>soll, weil dann die Funktionsdeaktivierung auftritt</span></strong></li><li><strong><span>&#8203;Verschiedene MÖbel wie z. B. ByeBye oder Banzai BÖden reagieren auf den Start bzw. Ende des Timers und kÖnnen den Timer-Start behindern, sodass dieser direkt danach wieder beendet</span></strong></li><li><strong><span>Es gibt verschiedene Faktoren, die den Timer beim Starten Buggen kÖnnen, die beste Methode ist daher die Effektzeit von MÖbelzustÄnde umschalten zu erhÖhen</span><span>&#8203;</span></strong></li></ul></div>
 
 <div class="iw-014"><div class="iw-026"></div>
 <a class="ew-button ew-button-small ew-button-normal" href="javascript:;" >
