@@ -1,6 +1,6 @@
 # easywired.de — Statische Custom-Site
 
-Selbstgehostete, statische Website für das private, nicht-kommerzielle Habbo-Fanprojekt **easyWIRED** von Surab Link.
+Selbstgehostete, statische Website für das private, nicht-kommerzielle Habbo-Fanprojekt **easyWIRED** von surab1996.
 
 **Kein Weebly, kein CMS, kein Backend, kein Tracking. Nur HTML, CSS und ein bisschen JavaScript.**
 
@@ -141,6 +141,6 @@ Vollständige Details siehe [`REFACTORING_NOTES.md`](REFACTORING_NOTES.md), [`SE
 
 ## Kontakt
 
-**Verantwortlich:** Surab Link, Robert-Kircher-Str. 4, 36037 Fulda — `kontakt@easywired.de`
+**Verantwortlich:** surab1996, Robert-Kircher-Str. 4, 36037 Fulda — `kontakt@easywired.de`
 
 Sicherheits-Findings bitte über [`.well-known/security.txt`](.well-known/security.txt) melden.

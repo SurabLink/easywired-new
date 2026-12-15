@@ -153,7 +153,7 @@ TEMPLATE = """<!DOCTYPE html>
       <span>easy<span style="color:var(--brand)">WIRED</span></span>
     </div>
     <div class="site-footer__meta">
-      Ein privates Habbo-Fanprojekt von Surab Link.<br>
+      Dies ist ein privates Habbo-Fanprojekt.<br>
       <a href="impressum-und-datenschutz.html">Impressum &amp; Datenschutz</a>
     </div>
   </div>
@@ -225,7 +225,7 @@ def extract_description(text: str) -> str:
     )
     if m:
         return html.unescape(m.group(1)).strip()
-    return "easyWIRED — privates Habbo-Wired-Fanprojekt von Surab Link."
+    return "easyWIRED — privates Habbo-Wired-Fanprojekt von surab1996."
 
 
 # ---------------------------------------------------------------------------

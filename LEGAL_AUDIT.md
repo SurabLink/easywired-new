@@ -2,7 +2,7 @@
 
 **Datum:** 2026-01-30  
 **Geprüfte Rechtsräume:** Deutschland (DDG, MStV, TDDDG, BDSG) + EU (DSGVO)  
-**Charakter der Webseite:** privates, nicht-kommerzielles Habbo-Fanprojekt von Surab Link, gehostet auf einem STRATO-VPS in Deutschland
+**Charakter der Webseite:** privates, nicht-kommerzielles Habbo-Fanprojekt von surab1996, gehostet auf einem STRATO-VPS in Deutschland
 
 ---
 
@@ -71,7 +71,7 @@ Implementiert in [`assets/privacy-notice.css`](assets/privacy-notice.css) (Theme
 
 ---
 
-## 4. Was Sie (Surab Link) noch tun sollten
+## 4. Was Sie (surab1996) noch tun sollten
 
 | Aufgabe | Warum | Aufwand |
 | --- | --- | --- |
