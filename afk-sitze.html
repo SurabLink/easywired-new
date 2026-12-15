@@ -183,7 +183,7 @@
 
 <div class="paragraph iw-020"><strong>Einstellung:</strong></div>
 
-<div class="paragraph iw-014">Damit der Teleport-Effekt verwendet werden kann, muss es zuerst einen geeigneten AuslÖser dafür geben. In diesem Fall passt Kollision am besten, da wir User indirekt dazu bringen auszulÖsen. Dann bleibt die Frage, wie Kollision überhaupt auslÖst. Damit eine Kollision stattfinden kann, muss es etwas geben, dass mit etwas (oder jemand) anderem kollidiert. Zum einen haben wir den Habbo User, zum anderen brauchen wir ein passendes MÖbelstück. Kollision reagiert auf verschiedene Bewegungs-Effekte, z. B. Angriff oder Flucht. Wir benÖtigen aber ein Bewegungs-Wired, welches eine feste Richtung beibehÄlt. Daher kommt nur noch der Effekt "<span>MÖbelrichtung Ändern" infrage (der Effekt "bewegen und drehen" besitzt keine KollisionsfÄhigkeiten!). </span>Das passende MÖbelstück kann eigentlich alles sein, was eine GrÖße von 1 Mal 1 (= 1 BodenflÄche) besitzt.&#8203; Für folgende Situation wird eine AFK-Einstellung gezeigt:</div>
+<div class="paragraph iw-014">Damit der Teleport-Effekt verwendet werden kann, muss es zuerst einen geeigneten Auslöser dafür geben. In diesem Fall passt Kollision am besten, da wir User indirekt dazu bringen auszulösen. Dann bleibt die Frage, wie Kollision überhaupt auslöst. Damit eine Kollision stattfinden kann, muss es etwas geben, dass mit etwas (oder jemand) anderem kollidiert. Zum einen haben wir den Habbo User, zum anderen brauchen wir ein passendes Möbelstück. Kollision reagiert auf verschiedene Bewegungs-Effekte, z. B. Angriff oder Flucht. Wir benötigen aber ein Bewegungs-Wired, welches eine feste Richtung beibehÄlt. Daher kommt nur noch der Effekt "<span>Möbelrichtung Ändern" infrage (der Effekt "bewegen und drehen" besitzt keine KollisionsfÄhigkeiten!). </span>Das passende Möbelstück kann eigentlich alles sein, was eine Größe von 1 Mal 1 (= 1 BodenflÄche) besitzt.&#8203; Für folgende Situation wird eine AFK-Einstellung gezeigt:</div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -201,7 +201,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph iw-014">Der linke Stuhl wird markiert und so eingestellt, dass er sich gegen den anderen Stuhl zu bewegen würde. Da die Bewegung blockiert wird, kann man im Wired nun eine Extraeinstellung vornehmen, was dann passieren soll. Es wird "Warten" ausgewÄhlt. So bleibt der Stuhl an Ort und Stelle. Das gleiche wird beim anderen Stuhl eingestellt mit einem der anderen "MÖbelrichtung Ändern".</div>
+<div class="paragraph iw-014">Der linke Stuhl wird markiert und so eingestellt, dass er sich gegen den anderen Stuhl zu bewegen würde. Da die Bewegung blockiert wird, kann man im Wired nun eine Extraeinstellung vornehmen, was dann passieren soll. Es wird "Warten" ausgewÄhlt. So bleibt der Stuhl an Ort und Stelle. Das gleiche wird beim anderen Stuhl eingestellt mit einem der anderen "Möbelrichtung Ändern".</div>
 
 <div><div class="ew-image ew-image-border-none  iw-004">
 <a>
@@ -210,7 +210,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph iw-014">Jetzt kollidieren beide Stühle gegeneinander. AusgelÖst werden die Richtung Ändern Wireds durch Effekt wiederholen (alternativ auch durch Periodisch lang). Dieser stellt den Timer dar, in welchem Intervall (ZeitabstÄnden) ein Teleport-Effekt erfolgt. Die empfohlene Einstellungszeit im Effekt wiederholen/Periodisch lang betrÄgt 1 bis 3 Minuten.&nbsp;</div>
+<div class="paragraph iw-014">Jetzt kollidieren beide Stühle gegeneinander. Ausgelöst werden die Richtung Ändern Wireds durch Effekt wiederholen (alternativ auch durch Periodisch lang). Dieser stellt den Timer dar, in welchem Intervall (ZeitabstÄnden) ein Teleport-Effekt erfolgt. Die empfohlene Einstellungszeit im Effekt wiederholen/Periodisch lang betrÄgt 1 bis 3 Minuten.&nbsp;</div>
 
 <div><div class="ew-multicol"><div class="ew-multicol-table-wrap iw-003">
 	<div class="ew-multicol-table">
@@ -241,7 +241,7 @@
 	</div>
 </div></div></div>
 
-<div class="paragraph iw-014">Wenn sich nun User auf diese Sitze setzen, werden sie automatisch vom KollisionsauslÖser erkannt. Daher muss dieser AuslÖser auch nicht eingestellt werden. Wenn Kollision aktiviert wird, sollen die Teleport-Effekte ausgelÖst werden. Damit die User aber an ihren PlÄtzen bleiben, muss eingestellt werden, dass sie immer zum selben Stuhl teleportiert werden. Jetzt haben wir aber gelernt, dass Kollision automatisch funktioniert und damit auch nicht unterscheiden kann, an welchem Platz jemand kollidiert wurde. Daher benÖtigen wir eine <strong>Bedingung</strong>, die dem Kollisions-Stapel nur erlaubt auszulÖsen, wenn ein User an einem bestimmten Ort sitzt. Die Kollision kann dann sozusagen nicht mehr den gesamten Raum wahrnehmen, sondern konzentriert sich nur noch auf die eingestellte Stelle. Dies kann mit der Bedingung "<span>AuslÖsender Habbo steht auf MÖbelstück"&nbsp;</span>erreicht werden.&nbsp;</div>
+<div class="paragraph iw-014">Wenn sich nun User auf diese Sitze setzen, werden sie automatisch vom Kollisionsauslöser erkannt. Daher muss dieser Auslöser auch nicht eingestellt werden. Wenn Kollision aktiviert wird, sollen die Teleport-Effekte ausgelöst werden. Damit die User aber an ihren PlÄtzen bleiben, muss eingestellt werden, dass sie immer zum selben Stuhl teleportiert werden. Jetzt haben wir aber gelernt, dass Kollision automatisch funktioniert und damit auch nicht unterscheiden kann, an welchem Platz jemand kollidiert wurde. Daher benötigen wir eine <strong>Bedingung</strong>, die dem Kollisions-Stapel nur erlaubt auszulösen, wenn ein User an einem bestimmten Ort sitzt. Die Kollision kann dann sozusagen nicht mehr den gesamten Raum wahrnehmen, sondern konzentriert sich nur noch auf die eingestellte Stelle. Dies kann mit der Bedingung "<span>Auslösender Habbo steht auf Möbelstück"&nbsp;</span>erreicht werden.&nbsp;</div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -250,7 +250,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph">Der linke Stuhl wird ausgewÄhlt, sodass sich der Stapel nur auf den Stuhl bezieht. Wenn Dort ein User kollidiert, dann wird nur er den Teleport-Effekt auslÖsen, der im selben Stapel liegt.</div>
+<div class="paragraph">Der linke Stuhl wird ausgewÄhlt, sodass sich der Stapel nur auf den Stuhl bezieht. Wenn Dort ein User kollidiert, dann wird nur er den Teleport-Effekt auslösen, der im selben Stapel liegt.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -290,7 +290,7 @@
 	</div>
 </div></div></div>
 
-<div class="paragraph">Was aber, wenn nur ein Einzelplatz als AFK-Sitz eingestellt werden soll? Auch dann gilt, dass der Stuhl unter Kollision stehen muss. Statt eines zweiten Stuhls kann ein anderes MÖbel in der GrÖße verwendet werden. Hier dient als Beispiel die Vase als KollisionsmÖbel.</div>
+<div class="paragraph">Was aber, wenn nur ein Einzelplatz als AFK-Sitz eingestellt werden soll? Auch dann gilt, dass der Stuhl unter Kollision stehen muss. Statt eines zweiten Stuhls kann ein anderes Möbel in der Größe verwendet werden. Hier dient als Beispiel die Vase als Kollisionsmöbel.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -299,7 +299,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph">Die Kollision zur Vasen-Richtung (3. Pfeil von links unter "Start direction") wird nicht benÖtigt, da dort kein User wÄre, der kollidiert werden kÖnnte. Dadurch wird auch ein Kollisionsstapel gespart. Es wird nur ein Kollisionsstapel für den Einzelplatz benÖtigt und genauso eingestellt wie bei den anderen 2 Stapeln. Bedingungs- und Teleport-Wired sind beide auf den Einzelplatz fixiert.&nbsp;<br /><br />Etwas herausfordernder wird es mit einem Sofa und anderen Sitz-MÖbeln mit mehreren PlÄtzen. Das 1. Problem ist der Teleport-Effekt. Wird das Sofa ausgewÄhlt, dann landet man nur auf einen der beiden PlÄtze.&nbsp;</div>
+<div class="paragraph">Die Kollision zur Vasen-Richtung (3. Pfeil von links unter "Start direction") wird nicht benötigt, da dort kein User wÄre, der kollidiert werden könnte. Dadurch wird auch ein Kollisionsstapel gespart. Es wird nur ein Kollisionsstapel für den Einzelplatz benötigt und genauso eingestellt wie bei den anderen 2 Stapeln. Bedingungs- und Teleport-Wired sind beide auf den Einzelplatz fixiert.&nbsp;<br /><br />Etwas herausfordernder wird es mit einem Sofa und anderen Sitz-Möbeln mit mehreren PlÄtzen. Das 1. Problem ist der Teleport-Effekt. Wird das Sofa ausgewÄhlt, dann landet man nur auf einen der beiden PlÄtze.&nbsp;</div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -308,7 +308,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph">Das 2. Problem wÄre die Bedingung, da auch dieser den Sofa als ganzes fixiert und somit die PlÄtze nicht getrennt eingestellt wÄren. Das bedeutet der User links auf dem Sofa kÖnnte nicht von dem User rechts unterschieden werden und sie hÄtten damit keinen festen Platz an dem sie bleiben kÖnnten. Sie würden mit der Zeit zwischen den PlÄtzen auf den Sofa wechseln - zumindest, wenn es das Teleport-Problem nicht gÄbe. Mit dem Teleport-Problem ist der linke Platz nutzlos, da jeder zum rechten Platz befÖrdert wird.</div>
+<div class="paragraph">Das 2. Problem wÄre die Bedingung, da auch dieser den Sofa als ganzes fixiert und somit die PlÄtze nicht getrennt eingestellt wÄren. Das bedeutet der User links auf dem Sofa könnte nicht von dem User rechts unterschieden werden und sie hÄtten damit keinen festen Platz an dem sie bleiben könnten. Sie würden mit der Zeit zwischen den PlÄtzen auf den Sofa wechseln - zumindest, wenn es das Teleport-Problem nicht gÄbe. Mit dem Teleport-Problem ist der linke Platz nutzlos, da jeder zum rechten Platz befördert wird.</div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -317,7 +317,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph">So würden nur immer mehr User ineinander sitzen und nicht jeder kÖnnte von der Kollision erfasst werden (meistens nur derselbe User). Deshalb ist es sehr wichtig, dass User bei einem AFK-System <strong>niemals ineinander</strong> geraten.&nbsp;Wie kann dieses Problem nun umgangen werden? Einfache Antwort: Wir benÖtigen <span>1 Mal 1 große MÖbel, die unter die Sofas kommen. Man kÖnnte sagen, dass diese&nbsp;1 Mal 1 MÖbel die eigentlichen Sitze sind, denn es wird so eingestellt wie am Anfang mit den zwei Stühlen.</span></div>
+<div class="paragraph">So würden nur immer mehr User ineinander sitzen und nicht jeder könnte von der Kollision erfasst werden (meistens nur derselbe User). Deshalb ist es sehr wichtig, dass User bei einem AFK-System <strong>niemals ineinander</strong> geraten.&nbsp;Wie kann dieses Problem nun umgangen werden? Einfache Antwort: Wir benötigen <span>1 Mal 1 große Möbel, die unter die Sofas kommen. Man könnte sagen, dass diese&nbsp;1 Mal 1 Möbel die eigentlichen Sitze sind, denn es wird so eingestellt wie am Anfang mit den zwei Stühlen.</span></div>
 
 <div><div class="ew-image ew-image-border-none  iw-006">
 <a>
@@ -326,7 +326,7 @@
 <div class="iw-001"></div>
 </div></div>
 
-<div class="paragraph">Statt Druckplatten kÖnnen auch unsichtbarere MÖbel genutzt werden. Die Platten wurden nur verwendet, damit die Einstellung leichter zu verfolgen ist. Manche nutzen gerne Blobs, die im Schatten kaum zu sehen sind, da sie selbst im deaktivierten Zustand dunkel sind. Natürlich hÄtte man noch die Kollision separat einbauen kÖnnen, sodass hinter den Sofa MÖbel stehen, die zum Sofa hin kollidieren, aber es bietet sich an direkt die MÖbel zu nehmen, die unter dem Sofa kommen. Damit wÄren die wichtigsten FÄlle mit dieser AFK-Methode erklÄrt.</div>
+<div class="paragraph">Statt Druckplatten können auch unsichtbarere Möbel genutzt werden. Die Platten wurden nur verwendet, damit die Einstellung leichter zu verfolgen ist. Manche nutzen gerne Blobs, die im Schatten kaum zu sehen sind, da sie selbst im deaktivierten Zustand dunkel sind. Natürlich hÄtte man noch die Kollision separat einbauen können, sodass hinter den Sofa Möbel stehen, die zum Sofa hin kollidieren, aber es bietet sich an direkt die Möbel zu nehmen, die unter dem Sofa kommen. Damit wÄren die wichtigsten FÄlle mit dieser AFK-Methode erklÄrt.</div>
 
 
 

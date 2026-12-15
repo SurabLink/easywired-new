@@ -62,7 +62,7 @@ Selbstgehostete, statische Website für das private, nicht-kommerzielle Habbo-Fa
 
 ### Neuen Menüpunkt hinzufügen
 
-Öffne alle 183 `.html`-Dateien und ergänze eine neue Zeile in der `<ul class="site-nav__list">`. **Trick:** Nutze VS-Codes „Ersetzen in Dateien"-Funktion.
+öffne alle 183 `.html`-Dateien und ergänze eine neue Zeile in der `<ul class="site-nav__list">`. **Trick:** Nutze VS-Codes „Ersetzen in Dateien"-Funktion.
 
 ```html
 <li><a class="site-nav__link" href="neue-seite.html">Neue Seite</a></li>
