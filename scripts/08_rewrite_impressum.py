@@ -26,7 +26,7 @@ IMPRESSUM_HTML = '''<div id="wsite-content" class="wsite-elements wsite-not-foot
 <h2 style="color:#a85f2e;">1. Anbieter &amp; inhaltlich Verantwortlicher</h2>
 <div class="paragraph">
 Angaben gem. § 5 Digitale-Dienste-Gesetz (DDG, vormals § 5 TMG) und § 18 Abs. 2 Medienstaatsvertrag (MStV):<br /><br />
-<strong>surab1996</strong><br />
+<strong>Surab L.</strong><br />
 Robert-Kircher-Str. 4<br />
 36037 Fulda<br />
 Deutschland<br /><br />
