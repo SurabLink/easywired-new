@@ -978,6 +978,38 @@ html[data-theme="dark"] .content h3 .legacy-font {
   }
 }
 
+/* Karten mit Kategorie-Label und Hinweis auf externes Ziel (z. B. YouTube) */
+.community-page .cf-card__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px 18px;
+}
+.community-page .cf-card__body .cf-card__title {
+  flex: 1 1 auto;
+  padding: 0;
+}
+.community-page .cf-card__kicker {
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.community-page .cf-card__external {
+  margin-top: 6px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
+.community-page .cf-card__external::after {
+  content: " \2197";
+}
+.community-page .cf-card:hover .cf-card__external,
+.community-page .cf-card:focus-visible .cf-card__external {
+  color: var(--brand);
+}
+
 /* Abschnitte mit Überschrift + kurzer Einleitung */
 .community-page .cf-section + .cf-section {
   margin-top: 48px;
