@@ -978,6 +978,160 @@ html[data-theme="dark"] .content h3 .legacy-font {
   }
 }
 
+/* Abschnitte mit Überschrift + kurzer Einleitung */
+.community-page .cf-section + .cf-section {
+  margin-top: 48px;
+}
+.community-page .cf-section__title {
+  margin: 0 0 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.35em;
+}
+.community-page .cf-section__lead {
+  margin: 0 0 20px;
+  padding-top: 10px;
+  color: var(--text-muted);
+  font-size: 0.95em;
+}
+
+/* Kurztutorials: Anleitungs-Kacheln über dem Raster */
+.community-page .cf-guide {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--cf-gap);
+  margin: 0 0 40px;
+}
+.community-page .cf-guide__item {
+  padding: 16px 18px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.community-page .cf-guide__title {
+  margin: 0 0 6px;
+  font-size: 1em;
+}
+.community-page .cf-guide__item p {
+  margin: 0;
+  font-size: 0.92em;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.community-page .cf-guide__item strong {
+  color: var(--text);
+}
+.community-page kbd {
+  padding: 1px 6px;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: var(--surface);
+  font: inherit;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+/* Tutorial-Karte: Bild + Titel + Fokus-Liste. Die ganze Karte ist über einen
+   gestreckten Link am Titel klickbar (kein Link um Listen herum). */
+.community-page .cf-card--tutorial {
+  position: relative;
+}
+.community-page .cf-card--tutorial:hover,
+.community-page .cf-card--tutorial:focus-within {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--brand);
+}
+.community-page .cf-card--tutorial .cf-card__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px 18px;
+}
+.community-page .cf-card--tutorial .cf-card__title {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.1em;
+}
+.community-page .cf-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+.community-page .cf-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-lg);
+}
+.community-page .cf-card__link:focus-visible {
+  outline: none;
+}
+.community-page .cf-card__link:focus-visible::after {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.community-page .cf-card--tutorial:hover .cf-card__title {
+  color: var(--brand-hover);
+}
+.community-page .cf-focus {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.community-page .cf-focus__label {
+  margin: 0 0 8px;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.community-page .cf-focus__list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.community-page .cf-focus__list li {
+  display: grid;
+  grid-template-columns: 7.5em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+  font-size: 0.9em;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+.community-page .cf-tag {
+  justify-self: start;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  font-size: 0.8em;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--text-muted);
+}
+/* Hervorgehobene Wireds: kräftiger Text + Markenfarbe am Tag */
+.community-page .cf-focus__list .is-main {
+  color: var(--text);
+}
+.community-page .cf-focus__list .is-main .cf-tag {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+@media (max-width: 640px) {
+  .community-page .cf-guide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .community-page .cf-focus__list li {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 8px;
+  }
+}
+
 /* Archiv-Liste: bleibt eine Liste, bekommt aber Hover-/Fokus-Feedback */
 .community-page .cf-archive {
   margin: 0;
@@ -1018,7 +1172,9 @@ html[data-theme="dark"] .content h3 .legacy-font {
     transition: none;
   }
   .community-page .cf-card:hover,
-  .community-page .cf-card:focus-visible {
+  .community-page .cf-card:focus-visible,
+  .community-page .cf-card--tutorial:hover,
+  .community-page .cf-card--tutorial:focus-within {
     transform: none;
   }
 }
