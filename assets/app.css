@@ -977,3 +977,48 @@ html[data-theme="dark"] .content h3 .legacy-font {
     text-align: center;
   }
 }
+
+/* Archiv-Liste: bleibt eine Liste, bekommt aber Hover-/Fokus-Feedback */
+.community-page .cf-archive {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.community-page .cf-archive li {
+  margin: 0;
+  border-bottom: 1px solid var(--border);
+}
+.community-page .cf-archive li:last-child {
+  border-bottom: 0;
+}
+.community-page .cf-archive a {
+  display: block;
+  padding: 10px 12px;
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-sm, 6px);
+  color: var(--brand);
+  text-decoration: none;
+  transition: background-color var(--t-fast), border-color var(--t-fast),
+    color var(--t-fast), padding-left var(--t-fast);
+}
+.community-page .cf-archive a:hover,
+.community-page .cf-archive a:focus-visible {
+  padding-left: 18px;
+  border-left-color: var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand-hover);
+}
+.community-page .cf-archive a:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .community-page .cf-card,
+  .community-page .cf-archive a {
+    transition: none;
+  }
+  .community-page .cf-card:hover,
+  .community-page .cf-card:focus-visible {
+    transform: none;
+  }
+}
