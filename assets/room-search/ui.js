@@ -10,6 +10,7 @@ import { matchesRoom, parseQuery, sortRooms } from './query.js';
 import { SessionStore, sessionKey } from './storage.js';
 
 const $ = (id) => document.getElementById(id);
+const PREVIEW_PROFILE_LIMIT = 20;
 
 function el(tag, { className, text, attrs, children } = {}) {
   const node = document.createElement(tag);
@@ -251,7 +252,7 @@ export class RoomSearchApp {
         parts.push(info.friendsHidden ? 'Freundesliste nicht öffentlich' : `${fmt(info.friendCount)} Freunde`);
       }
       this.#appendLog(`Warteschlange: ${parts.join(', ')}`);
-      await this.#run();
+      await this.#run(PREVIEW_PROFILE_LIMIT);
     } catch (error) {
       this.#clearThrottleCountdown();
       this.#engine = null;
@@ -272,11 +273,11 @@ export class RoomSearchApp {
     await this.#run();
   }
 
-  async #run() {
+  async #run(profileLimit) {
     this.#setState('running');
     const signal = this.#controller.signal;
     try {
-      const outcome = await this.#engine.runBatch({ signal });
+      const outcome = await this.#engine.runBatch({ signal, profileLimit });
       await this.#persist(true);
       this.#afterBatch(outcome);
     } catch (error) {
@@ -299,6 +300,9 @@ export class RoomSearchApp {
     const suffix = notes.length ? ` (${notes.join(', ')})` : '';
 
     switch (reason) {
+      case 'preview':
+        this.#setStatus(`Erste ${fmt(PREVIEW_PROFILE_LIMIT)} Profile geprüft: ${found}${suffix}. Klicke „Weiter“, um weitere Profile zu durchsuchen.`, 'ok');
+        break;
       case 'batch':
         this.#setStatus(`${found}${suffix}. Klicke „Weiter“ für die nächsten Räume.`, 'ok');
         break;

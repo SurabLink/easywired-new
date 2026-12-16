@@ -72,6 +72,22 @@ describe('sanitizeConfig', () => {
 });
 
 describe('SearchEngine', () => {
+  test('Vorschau endet auch bei leeren Profilen und setzt beim nächsten Profil fort', async () => {
+    const db = world();
+    db[uid(2)].rooms = [];
+    const { engine } = make(db, { query: '' });
+    await engine.prepare();
+
+    const preview = await engine.runBatch({ profileLimit: 1 });
+    assert.equal(preview.reason, 'preview');
+    assert.equal(preview.progress.scannedRooms, 0);
+    assert.equal(engine.state.qi, 1);
+
+    const rest = await engine.runBatch();
+    assert.equal(rest.reason, 'done');
+    assert.deepEqual(engine.state.results.map((entry) => entry.id), ['300']);
+  });
+
   test('findet Treffer bei Freunden; private Profile werden gezählt', async () => {
     const { engine } = make(world());
     await engine.prepare();

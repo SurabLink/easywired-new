@@ -193,7 +193,7 @@ export class SearchEngine {
    * Alle Anfragen eines Laufs (auch das Vorladen) hängen an einem eigenen Controller,
    * der beim Ende des Laufs abgebrochen wird – so laufen nie Anfragen im Hintergrund weiter.
    */
-  async runBatch({ signal } = {}) {
+  async runBatch({ signal, profileLimit = Infinity } = {}) {
     const run = new AbortController();
     const onAbort = () => run.abort();
     if (signal?.aborted) run.abort();
@@ -202,7 +202,7 @@ export class SearchEngine {
     this.#run = run;
     this.#discardUnusable();
     try {
-      return await this.#loop(run.signal);
+      return await this.#loop(run.signal, profileLimit);
     } finally {
       signal?.removeEventListener('abort', onAbort);
       run.abort();
@@ -227,11 +227,12 @@ export class SearchEngine {
     }
   }
 
-  async #loop(signal) {
+  async #loop(signal, profileLimit) {
     const { state } = this;
     const { config } = state;
     let batchScanned = 0;
     let iterations = 0;
+    const profileEnd = state.qi + profileLimit;
 
     try {
       while (true) {
@@ -239,8 +240,9 @@ export class SearchEngine {
         if (state.scannedRooms >= config.maxRooms) return this.#finish('max-rooms');
         if (state.qi >= state.queue.length) return this.#finish('done');
         if (batchScanned >= config.batchSize) return this.#finish('batch');
+        if (state.qi >= profileEnd) return this.#finish('preview');
 
-        this.#prefetch(signal);
+        this.#prefetch(signal, profileEnd);
         const user = state.queue[state.qi];
 
         let rooms;
@@ -395,9 +397,9 @@ export class SearchEngine {
   }
 
   /** Startet Anfragen für die nächsten Habbos vor, damit das Netzwerk nie leerläuft. */
-  #prefetch(signal) {
+  #prefetch(signal, profileEnd) {
     const { state } = this;
-    const end = Math.min(state.queue.length, state.qi + NETWORK.lookahead);
+    const end = Math.min(profileEnd, state.queue.length, state.qi + NETWORK.lookahead);
     for (let index = state.qi; index < end; index += 1) {
       const user = state.queue[index];
       const entry = this.#entry(user, signal);
