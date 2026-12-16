@@ -79,7 +79,13 @@ jobs:
           printf '%s\n' "$STRATO_SSH_KEY" > "$HOME/.ssh/id_rsa"
           chmod 600 "$HOME/.ssh/id_rsa"
 
-          ssh-keyscan -T 10 -p "$STRATO_PORT" -H "$STRATO_HOST" > "$HOME/.ssh/known_hosts"
+          ssh-keyscan -T 10 -p "$STRATO_PORT" -t ed25519 -H "$STRATO_HOST" > "$HOME/.ssh/known_hosts"
+          expected_fingerprint='SHA256:TOVr8e5cEAiwdnmB7aE3jQG3qyFGZHL0asIKSDW6mXg'
+          fingerprint=$(ssh-keygen -lf "$HOME/.ssh/known_hosts" | awk '{print $2}')
+          if [[ "$fingerprint" != "$expected_fingerprint" ]]; then
+            echo "STRATO SSH host key does not match the pinned fingerprint."
+            exit 1
+          fi
           chmod 644 "$HOME/.ssh/known_hosts"
 
       - name: Rsync deploy
@@ -100,5 +106,12 @@ jobs:
             --exclude='.env*' \
             --exclude='node_modules/' \
             --exclude='tests/' \
+            --exclude='/backend/' \
+            --exclude='/frontend/' \
+            --exclude='/scripts/' \
+            --exclude='/memory/' \
+            --exclude='/test_reports/' \
+            --exclude='/*.md' \
+            --exclude='/serve.json' \
             -e "ssh -p $STRATO_PORT -i $HOME/.ssh/id_rsa -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$HOME/.ssh/known_hosts" \
             ./ "${STRATO_USER}@${STRATO_HOST}:${STRATO_TARGET_DIR}/"
