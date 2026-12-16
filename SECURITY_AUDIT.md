@@ -186,6 +186,25 @@ Während des initialen Pushes wurde ein GitHub Personal Access Token (`github_pa
 
 ---
 
+### 13. Raumsuche – direkter Browser-Zugriff auf die Habbo-API (INFO – bewertet & abgesichert)
+
+Die Funktion „WIRED Freundes-Raum-Suche“ (`wired-raumlume.html`, Code in `assets/room-search/`) ruft im Browser **direkt** die öffentliche Habbo-API auf (`https://www.habbo.<tld>/api/public/...`). Es gibt keinen Proxy/Backend. Bewertung und Maßnahmen:
+
+| Risiko | Maßnahme |
+| --- | --- |
+| Lockerung der CSP (`connect-src`) | Nur diese eine Seite erhält die neun Habbo-Hosts (Meta-CSP **und** nginx-`map $uri` in [`docs/nginx-security.conf`](docs/nginx-security.conf)); alle anderen Seiten behalten `connect-src 'self'`. Kein `unsafe-inline` für Skripte, keine Inline-Handler. |
+| SSRF/Open-Redirect-ähnliche Eingaben | Hosts stammen ausschließlich aus einer Whitelist (`config.js`); Nutzereingaben gelangen nur URL-kodiert in Query/Pfad. Benutzer-IDs und Raum-IDs werden per Regex validiert, bevor sie in URLs landen. |
+| XSS durch Raumdaten (Name, Beschreibung, Tags, Besitzer) | Antworten werden normalisiert (`model.js`); DOM-Aufbau nur über `createElement`/`textContent`, nie `innerHTML`. Per Browser-Test mit Payloads (`<img onerror>`, `<script>`, `javascript:`-Thumbnail) verifiziert. |
+| Fremde Bild-Hosts | Thumbnails nur von `https` und erlaubten Hosts (Habbo-Hotels, `habbo-stories-content.s3.amazonaws.com`), sonst verworfen. |
+| CSV-Formel-Injektion | Zellen mit `= + - @` werden mit `'` entschärft (`export.js`). |
+| Datenschutz / Tracking | Anfragen erst nach Klick, `credentials: omit`, `referrerPolicy: no-referrer`, keine Cookies. Lokale Speicherung (IndexedDB) nur per Opt-in; Hinweise in der Datenschutzerklärung (Ergänzung zu Ziffern 8/10/11). |
+| Missbrauch/Überlastung der Habbo-API | Gemessene Grenze: ≈ 2 Anfragen/s sind unbedenklich, ≈ 3/s lösen beim DDoS-Schutz der API (DOSarrest) eine mehrminütige Sperre aus (HTTP 429 **ohne** CORS-Header, im Browser nur als Netzwerkfehler sichtbar). Der Client drosselt daher auf ≈ 1,7 Anfragen/s, vermeidet CORS-Preflights (keine `cache`-/Zusatz-Header) und pausiert bei Netzwerkfehlern eskalierend (10 s → 120 s). |
+| Manipulierter lokaler Speicher | Wiederhergestellter Zustand wird vollständig neu validiert (`SearchEngine.restore`). |
+
+Tests: `node --test tests/js` (47 Unit-Tests, laufen auch vor jedem Deploy in der GitHub-Action).
+
+---
+
 ## Was bewusst NICHT geändert wurde
 
 | Bereich | Begründung |

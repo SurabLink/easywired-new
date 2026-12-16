@@ -100,6 +100,27 @@ Steckt in `assets/app.js`, Funktion `bindThemeToggle()`. Speichert Auswahl in `l
 
 Wörter ändern? → `assets/privacy-notice.js`, Funktion `buildBanner()`.
 
+### Raumsuche („WIRED Freundes-Raum-Suche“ auf `wired-raumlume.html`)
+
+Reines Frontend aus ES-Modulen in [`assets/room-search/`](assets/room-search/), ohne Build-Schritt und ohne Backend. Die Seite lädt `main.js` per `<script type="module">`.
+
+| Datei | Aufgabe |
+| --- | --- |
+| `config.js` | Hotel-Whitelist, Limits, Netzwerk-Parameter (Tempo, Pausen), Link-Bau |
+| `habbo-client.js` | API-Client: Tempo-Steuerung, Parallelität, Retry/Backoff, Drosselungs-Erkennung, Timeout, Abbruch |
+| `model.js` | Validierung/Normalisierung der API-Antworten |
+| `query.js` | Suchsyntax (`"Phrase"`, `-ausschluss`, `owner:`, `tag:` …) und Sortierung |
+| `engine.js` | Warteschlange (Freunde, Freunde von Freunden), Batch-Verarbeitung, Pause/Fortsetzen, Snapshot/Restore |
+| `storage.js` | Optionale IndexedDB-Speicherung (nur mit Opt-in) |
+| `export.js` | CSV-Export mit Formel-Schutz |
+| `ui.js` / `main.js` | DOM, Formular, Status, Ergebnis-Karten |
+
+**Wichtig beim Ändern:**
+
+- Die Habbo-API liegt hinter einem DDoS-Schutz. Wird `NETWORK.startIntervalMs` (aktuell 600 ms) deutlich gesenkt oder werden Zusatz-Header/`cache`-Modi in `fetch` ergänzt (→ Preflight), droht eine mehrminütige IP-Sperre. Siehe Messwerte in [`SECURITY_AUDIT.md`](SECURITY_AUDIT.md) (Punkt 13).
+- Neue Hotels müssen in `config.js` **und** in der CSP (Meta-Tag der Seite + `docs/nginx-security.conf`) ergänzt werden.
+- Tests: `node --test tests/js` (Node ≥ 20, keine Abhängigkeiten). Sie laufen auch im Deploy-Workflow.
+
 ---
 
 ## Deployment

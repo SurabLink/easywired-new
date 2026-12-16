@@ -37,6 +37,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Run JavaScript unit tests (Raumsuche)
+        run: node --test tests/js
+
       - name: Validate deploy settings
         shell: bash
         run: |
@@ -91,5 +99,6 @@ jobs:
             --exclude='README*' \
             --exclude='.env*' \
             --exclude='node_modules/' \
+            --exclude='tests/' \
             -e "ssh -p $STRATO_PORT -i $HOME/.ssh/id_rsa -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$HOME/.ssh/known_hosts" \
             ./ "${STRATO_USER}@${STRATO_HOST}:${STRATO_TARGET_DIR}/"
