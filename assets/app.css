@@ -873,6 +873,241 @@ html[data-theme="dark"] .content h3 .legacy-font {
   color: var(--brand) !important;
 }
 
+/* Commands: a consistent reference grid for the chat-command previews. */
+.commands-hero {
+  margin-bottom: 32px;
+}
+.commands-hero .page-hero__subtitle {
+  max-width: 520px;
+  margin: 0 auto;
+}
+.commands-page .commands-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0 0 44px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--brand);
+  border-radius: var(--radius-lg);
+  background: var(--brand-soft);
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.65;
+}
+.commands-disclaimer__icon {
+  display: grid;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--brand);
+  color: var(--text-invert);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+.commands-page .commands-disclaimer p {
+  margin: 2px 0 0;
+}
+.commands-page .commands-section {
+  margin-bottom: 52px;
+}
+.commands-section__heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+.commands-section__eyebrow {
+  margin: 0 0 6px;
+  color: var(--brand);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.commands-section__heading h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(24px, 3vw, 30px);
+  letter-spacing: -0.5px;
+}
+.commands-section__count {
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.commands-section__lead {
+  margin: 0 0 20px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+.commands-page code {
+  display: inline-block;
+  max-width: 100%;
+  padding: 2px 7px;
+  overflow-wrap: anywhere;
+  border-radius: 6px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-family: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+  font-size: 0.88em;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* Einheitliche Karte für jeden Befehl, jeden Schritt und jedes Tutorial.
+   Bild links in fester Spalte, Text rechts; --stack stellt breite Medien
+   unter den Text, --text ist eine reine Textkarte. */
+.media-list {
+  display: grid;
+  gap: 16px;
+}
+.media-card {
+  display: grid;
+  grid-template-columns: 420px minmax(0, 1fr);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.media-card__media {
+  display: grid;
+  min-width: 0;
+  padding: 16px;
+  place-items: center;
+  border-right: 1px solid var(--border);
+  background: var(--bg-subtle);
+}
+a.media-card__media {
+  cursor: zoom-in;
+  transition: background-color var(--t-fast) ease;
+}
+a.media-card__media:hover,
+a.media-card__media:focus-visible {
+  background: var(--brand-soft);
+  outline: none;
+}
+.commands-page .media-card__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 280px;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 4px;
+}
+.commands-page .media-card__media--tall img {
+  max-height: 440px;
+}
+.media-card__body {
+  align-self: center;
+  min-width: 0;
+  padding: 24px 28px;
+}
+.media-card__step {
+  margin: 0 0 6px;
+  color: var(--brand);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.commands-page .media-card__body h3 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-size: 19px;
+  line-height: 1.35;
+}
+.commands-page .media-card__body p {
+  margin: 0 0 10px;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.commands-page .media-card__body p:last-child {
+  margin-bottom: 0;
+}
+.commands-page .media-card__body p.media-card__step {
+  margin-bottom: 6px;
+  color: var(--brand);
+  font-size: 11px;
+}
+.commands-page .media-card__body strong,
+.commands-page .media-card__foot strong {
+  color: var(--text);
+}
+.media-card--text,
+.media-card--stack {
+  grid-template-columns: minmax(0, 1fr);
+}
+.media-card--stack .media-card__body {
+  align-self: stretch;
+}
+.media-card--stack .media-card__media {
+  border-right: 0;
+  border-block: 1px solid var(--border);
+}
+.commands-page .media-card--stack .media-card__media img {
+  width: auto;
+  max-width: min(100%, 720px);
+  max-height: 340px;
+}
+.commands-page .media-card--stack .media-card__media video {
+  width: auto;
+  max-width: min(100%, 720px);
+  max-height: 420px;
+  margin: 0;
+  border-radius: 4px;
+  box-shadow: none;
+}
+.media-card__foot {
+  padding: 18px 28px 22px;
+}
+.commands-page .media-card__foot p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+@media (max-width: 760px) {
+  .media-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .media-card__media {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .commands-page .media-card__media img {
+    max-height: 260px;
+  }
+  .commands-page .media-card__media--tall img {
+    max-height: 380px;
+  }
+  .media-card__body {
+    padding: 20px;
+  }
+  .media-card__foot {
+    padding: 16px 20px 20px;
+  }
+}
+
+@media (max-width: 420px) {
+  .commands-section__heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
 /* ---------- Community-Fragen: Kopfzeile + Karten-Raster -----------------
    Alle Vorschaubilder erscheinen im einheitlichen 16:9-Format (object-fit),
    die Karten sind gleich hoch und das Raster bricht responsiv um. */
@@ -1774,4 +2009,118 @@ html[data-theme="dark"] .community-page .ewfrs-pill.ewfrs-yellow {
   .community-page .cf-card--tutorial:focus-within {
     transform: none;
   }
+}
+
+/* Themen-Karte für Übersichtsseiten: Icon-Kachel links, Titel + Linkliste rechts.
+   Die Links nutzen die vorhandene .cf-archive-Liste und bekommen einen Pfeil. */
+.community-page .cf-topic {
+  display: grid;
+  grid-template-columns: 136px minmax(0, 1fr);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+.community-page .cf-topic + .cf-topic {
+  margin-top: 20px;
+}
+.community-page .cf-topic__icon {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  border-right: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--brand);
+}
+.community-page .cf-topic__icon img {
+  display: block;
+  width: 96px;
+  height: auto;
+  max-width: 100%;
+  max-height: 104px;
+  margin: 0;
+  object-fit: contain;
+  border-radius: 0;
+}
+.community-page .cf-topic__icon svg {
+  width: 64px;
+  height: 64px;
+}
+.community-page .cf-topic__body {
+  align-self: center;
+  min-width: 0;
+  padding: 20px 24px;
+}
+.community-page .cf-topic__title {
+  margin: 0 0 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.35em;
+}
+.community-page .cf-topic .cf-archive a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 600;
+}
+.community-page .cf-topic .cf-archive a::after {
+  content: "\2192";
+  flex: 0 0 auto;
+  opacity: 0.45;
+  transition: opacity var(--t-fast), transform var(--t-fast);
+}
+.community-page .cf-topic .cf-archive a:hover::after,
+.community-page .cf-topic .cf-archive a:focus-visible::after {
+  opacity: 1;
+  transform: translateX(3px);
+}
+@media (max-width: 640px) {
+  .community-page .cf-topic {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .community-page .cf-topic__icon {
+    padding: 14px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .community-page .cf-topic__icon img {
+    max-height: 72px;
+  }
+  .community-page .cf-topic__icon svg {
+    width: 48px;
+    height: 48px;
+  }
+  .community-page .cf-topic__body {
+    padding: 16px 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .community-page .cf-topic .cf-archive a::after {
+    transition: none;
+  }
+  .community-page .cf-topic .cf-archive a:hover::after,
+  .community-page .cf-topic .cf-archive a:focus-visible::after {
+    transform: none;
+  }
+}
+
+.font-size-16px {
+  font-size: 16px;
+}
+.font-size-19px {
+  font-size: 19px;
+}
+
+.font-size-24px {
+  font-size: 24px;
+}
+
+.font-size-32px {
+  font-size: 32px;
+}
+
+.font-size-40px {
+  font-size: 40px;
 }

@@ -78,7 +78,7 @@
 .iw-071 { display: table !important; width:auto !important; position:relative !important; float:left !important; max-width:100% !important; clear:left !important; margin-top:0px !important; *margin-top:0px !important; }
 .iw-072 { display: table-caption !important; caption-side: bottom !important; font-size: 90% !important; margin-top: -10px !important; margin-bottom: 10px !important; text-align: center !important; }
 .iw-073 { width:100% !important; clear:both !important; visibility:hidden !important; }
-.iw-074 { color:rgb(51, 51, 51) !important; }
+/* .iw-074 { color:rgb(51, 51, 51) !important; } */
 .iw-075 { padding:14px !important; border:1px solid #ddd !important; background:#f7f7f7 !important; color:#555 !important; font-size:13px !important; border-radius:4px !important; margin:10px 0 !important; }
 .iw-076 { clear:both !important; }
 .iw-077 { width:5.0869565217391% !important; padding:0 15px !important; }
